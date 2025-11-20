@@ -1,0 +1,612 @@
+<odoo>
+    <!-- Alimentos Templates -->
+
+    <!-- Main Pages -->
+    <template id="alimentos_y_bebidas">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <!-- SIDEBAR -->
+                <t t-set="category" t-value="'alimentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <!-- MAIN CONTENT -->
+                <div class="main-content">
+                    <div class="page-header">
+                        <h1>Alimentos y Bebidas</h1>
+                    </div>
+                    <div class="page-content">
+                        <p>La información está organizada según las etapas del ciclo de vida de los productos, desde autorización para comercialización, vigilancia poscomercialización, hasta sanción por incumplimiento.</p>
+                    </div>
+
+                    <div class="apps-grid">
+                        <div class="row justify-content-center">
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/alimentos" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-utensils"/>
+                                    </div>
+                                    <h5>General</h5>
+                                    <p>Información general sobre alimentos y bebidas.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/alimentos/carne" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-drumstick-bite"/>
+                                    </div>
+                                    <h5>Carne</h5>
+                                    <p>Información sobre regulación sanitaria de productos cárnicos.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/alimentos/bebidas-alcoholicas" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-beer"/>
+                                    </div>
+                                    <h5>Bebidas Alcohólicas</h5>
+                                    <p>Información sobre regulación de bebidas alcohólicas.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/alimentos/pesca-y-acuicultura" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-fish"/>
+                                    </div>
+                                    <h5>Pesca y Acuicultura</h5>
+                                    <p>Información sobre productos pesqueros y acuícolas.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/alimentos/otros-alimentos-y-bebidas" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-utensils"/>
+                                    </div>
+                                    <h5>Otros Alimentos y Bebidas</h5>
+                                    <p>Información sobre otros productos alimenticios.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/alimentos/sala-especializada" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-gavel"/>
+                                    </div>
+                                    <h5>Sala Especializada</h5>
+                                    <p>Información sobre procesos especializados.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/alimentos/plan-nacional-de-ivc" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-clipboard-list"/>
+                                    </div>
+                                    <h5>Plan Nacional de IVC</h5>
+                                    <p>Información sobre el plan nacional de inocuidad.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/alimentos/entidades-territoriales" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-map-marked-alt"/>
+                                    </div>
+                                    <h5>Entidades Territoriales</h5>
+                                    <p>Información sobre entidades territoriales.</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <!-- Subpages for Alimentos -->
+    <template id="alimentos_subpage">
+        <t t-call="website.layout">
+            <t t-set="head">
+                <script type="text/javascript" src="/invima_website/static/src/js/tabs_accordion.js"/>
+            </t>
+            <div class="invima-website">
+                <!-- SIDEBAR -->
+                <t t-set="category" t-value="'alimentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <!-- Main Content -->
+                <main class="main-content">
+                    <!-- Hero Section -->
+                    <div class="content-card hero-card hero-alimentos">
+                        <div class="text-center">
+                            <img src="/invima_website/static/src/img/icons/alimentos_color.png" alt="Alimentos" class="hero-icon" style="background: rgba(255,255,255,0.9); border-radius: 12px; padding: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.3);"/>
+                            <t t-if="subpage == 'carne'">
+                                <h1 style="color: white; margin-bottom: 1rem;">Carne</h1>
+                            </t>
+                            <t t-elif="subpage == 'bebidas-alcoholicas'">
+                                <h1 style="color: white; margin-bottom: 1rem;">Bebidas Alcohólicas</h1>
+                            </t>
+                            <t t-elif="subpage == 'pesca-y-acuicultura'">
+                                <h1 style="color: white; margin-bottom: 1rem;">Pesca y Acuicultura</h1>
+                            </t>
+                            <t t-elif="subpage == 'otros-alimentos-y-bebidas'">
+                                <h1 style="color: white; margin-bottom: 1rem;">Otros Alimentos y Bebidas</h1>
+                            </t>
+                            <t t-elif="subpage == 'sala-especializada'">
+                                <h1 style="color: white; margin-bottom: 1rem;">Sala Especializada</h1>
+                            </t>
+                            <t t-elif="subpage == 'plan-nacional-de-ivc'">
+                                <h1 style="color: white; margin-bottom: 1rem;">Plan Nacional de IVC</h1>
+                            </t>
+                            <t t-elif="subpage == 'entidades-territoriales'">
+                                <h1 style="color: white; margin-bottom: 1rem;">Entidades Territoriales</h1>
+                            </t>
+                        </div>
+                    </div>
+                    <div class="content-wrapper">
+                        <div class="page-content">
+                            <t t-if="subpage == 'carne'">
+                                <!-- DESCRIPCIÓN INTRODUCTORIA -->
+                                <div class="intro-description">
+                                    <p>El Invima inspecciona, vigila y controla la cadena productiva de la carne, es decir las actividades relacionadas con el sacrificio, desposte y desprese, importación y exportación, buscando garantizar la inocuidad de carne en el país.</p>
+                                </div>
+
+                                <!-- SISTEMA DE TABS -->
+                                <div class="content-tabs">
+                                    <div class="tabs-nav">
+                                        <button class="tab-button active" data-tab="autorizacion">Autorización de Comercialización</button>
+                                        <button class="tab-button" data-tab="formatos">Formatos trámites y Guías – Autorización sanitaria y Certificación HACCP</button>
+                                        <button class="tab-button" data-tab="establecimientos">Establecimientos y Listados Autorizados por el Invima</button>
+                                        <button class="tab-button" data-tab="normatividad">Normatividad aplicable a plantas de beneficio animal</button>
+                                    </div>
+
+                                    <div class="tab-content">
+                                        <div class="tab-pane active" id="autorizacion">
+                                            <div class="tab-description">
+                                                <p>Es la etapa en la que previo cumplimiento de todos los requisitos establecidos en la normatividad sanitaria vigente, el Invima autoriza a una persona natural o jurídica para fabricar, envasar o importar un alimento con destino al consumo humano.</p>
+
+                                                <p>El numeral 2 del artículo 37 de la Resolución 2674 de 2013 exime a los alimentos de origen animal crudos refrigerados o congelados que no hayan sido sometidos a ningún proceso de transformación de la obligatoriedad de obtener autorizaciones de comercialización.</p>
+
+                                                <p>La información sobre exportación e importación de carne la puede revisar en la sección <a href="/el-instituto/acceso-mercados-internacionales">Acceso a Mercados Internacionales</a>.</p>
+                                            </div>
+
+                                            <!-- ACORDEONES -->
+                                            <div class="accordion-section">
+                                                <div class="accordion-item">
+                                                    <button class="accordion-header" data-accordion="haccp">
+                                                        <span>Autorización Sanitaria y Certificación HACCP</span>
+                                                        <i class="fa fa-chevron-down"/>
+                                                    </button>
+                                                    <div class="accordion-content" id="haccp">
+                                                        <p>La Autorización Sanitaria es un procedimiento administrativo mediante el cual el Invima habilita a una persona natural o jurídica responsable de un establecimiento para ejercer las actividades de beneficio, desposte, desprese y acondicionamiento de carne y productos cárnicos comestibles bajo las condiciones sanitarias establecidas en el Decreto 1500 de 2007, sus modificaciones y resoluciones reglamentarias.</p>
+
+                                                        <p>La implementación y certificación del sistema HACCP es de carácter voluntario para las plantas de beneficio, desposte, desprese y acondicionamiento de carne y productos cárnicos comestibles. Sin embargo, aquellos establecimientos interesados en realizar procesos de exportación o que decidan implementarlo, dicha certificación deberá ser emitida por el Invima y tendrá una vigencia de 2 años.</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="accordion-item">
+                                                    <button class="accordion-header" data-accordion="notificaciones">
+                                                        <span>Notificaciones por aviso</span>
+                                                        <i class="fa fa-chevron-down"/>
+                                                    </button>
+                                                    <div class="accordion-content" id="notificaciones">
+                                                        <p>Contenido sobre Notificaciones por aviso.</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="accordion-item">
+                                                    <button class="accordion-header collapsed" data-accordion="faq">
+                                                        <span>Preguntas frecuentes</span>
+                                                        <i class="fa fa-chevron-down"/>
+                                                    </button>
+                                                    <div class="accordion-content show" id="faq">
+                                                        <div class="faq-list">
+                                                            <div class="faq-item">
+                                                                <h5>¿Qué es la Autorización Sanitaria?</h5>
+                                                                <p>La Autorización Sanitaria es el documento que expide el INVIMA mediante el cual se autoriza a una persona natural o jurídica para fabricar, envasar o importar alimentos con destino al consumo humano.</p>
+                                                            </div>
+                                                            <div class="faq-item">
+                                                                <h5>¿Cuáles son los requisitos para obtener la Autorización Sanitaria?</h5>
+                                                                <p>Los requisitos incluyen: contar con instalaciones adecuadas, implementar sistemas de gestión de calidad, cumplir con las normas sanitarias vigentes, entre otros.</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="tab-pane" id="formatos">
+                                            <div class="tab-description">
+                                                <h4>Guías para la implementación del Decreto 1500 de 2007 y sus Resoluciones reglamentarias:</h4>
+                                                <p>Antes de solicitar la visita de Autorización Sanitaria realice la autoevaluación del cumplimiento sanitario de su establecimiento de acuerdo con la categoría de la planta y especie mediante los Formatos de Evaluación del Nivel Sanitario de Cumplimiento FENSC:</p>
+
+                                                <ul>
+                                                    <li>FENSC Porcinos Nacional</li>
+                                                    <li>FENSC Especiales de Aves</li>
+                                                    <li>FENSC Desprese Aves no anexa</li>
+                                                    <li>FENSC Desposte no anexa</li>
+                                                    <li>FENSC Bovinos nacional</li>
+                                                    <li>FENSC AVES</li>
+                                                    <li>FENSC - Autoconsumo</li>
+                                                    <li>FENSC - Establecimientos acondicionadores de carne y productos cárnicos</li>
+                                                    <li>FENSC Chigüiros Nacional</li>
+                                                    <li>FENSC Orden Crocodylia</li>
+                                                    <li>Cartilla implementación Decreto 1500 de 2007</li>
+                                                    <li>Cartilla Bienestar Animal en plantas de beneficio de bovinos y porcinos</li>
+                                                    <li>Guía Técnica para la elaboración de programas sanitarios</li>
+                                                </ul>
+
+                                                <h4>Documentos para la solicitud de la visita de Autorización Sanitaria:</h4>
+                                                <ul>
+                                                    <li>Carta (oficio) de solicitud para visita de Autorización Sanitaria en el que indique el tipo de establecimiento, la categoría de la planta y especie, firmado por la persona natural o jurídica responsable del establecimiento.</li>
+                                                    <li>Solicitud de Trámites de Auditorías y Certificaciones - Alimentos y Bebidas (ASS-AYC-FM159)</li>
+                                                    <li>Soporte de pago Electrónico o PSE o aquel que determine el Instituto de la tarifa correspondiente a la Autorización Sanitaria, de acuerdo con el Manual tarifario vigente (Código: 4052-1).</li>
+                                                    <li>Plano de la planta indicando únicamente áreas.</li>
+                                                    <li>Diligenciar y adjuntar el ASS-AYC-FM172 - INSCRIPCIÓN DE PLANTAS DE BENEFICIO ANIMAL, DESPOSTE, DESPRESE O ACONDICIONAMIENTO DE CARNE Y PRODUCTOS CÁRNICOS COMESTIBLES</li>
+                                                </ul>
+
+                                                <h4>Documentos para la solicitud de la visita de Clasificación de Plantas de beneficio Animal (aplica para las plantas que procesen las especies de animales que aún no cuentan con un reglamento técnico bajo Decreto 1500 de 2007):</h4>
+                                                <ul>
+                                                    <li>Carta (oficio) de solicitud para visita de Autorización Sanitaria en el que indique el tipo de establecimiento y especie, firmado por la persona natural o jurídica responsable del establecimiento.</li>
+                                                    <li>Solicitud de Trámites de Auditorías y Certificaciones - Alimentos y Bebidas (ASS-AYC-FM159)</li>
+                                                    <li>Soporte de pago Electrónico o PSE o aquel que determine el Instituto de la tarifa correspondiente a la Clasificación de Plantas de beneficio Animal, de acuerdo con el Manual tarifario vigente (Código: 4095-1, 4095-2).</li>
+                                                    <li>Plano de la planta indicando únicamente áreas.</li>
+                                                    <li>Diligenciar y adjuntar el ASS-AYC-FM172 - INSCRIPCIÓN DE PLANTAS DE BENEFICIO ANIMAL, DESPOSTE, DESPRESE O ACONDICIONAMIENTO DE CARNE Y PRODUCTOS CÁRNICOS COMESTIBLES</li>
+                                                </ul>
+
+                                                <h4>Documentos para la solicitud de la visita de Certificación HACCP:</h4>
+                                                <ul>
+                                                    <li>Carta (oficio) de solicitud del interesado que incluya el alcance de la certificación.</li>
+                                                    <li>Soporte de consignación virtual o PSE del pago de la tarifa correspondiente de acuerdo con el tipo de certificación, si es bajo el Decreto 60 de 2002 (código: 4030) o el Decreto 1500 de 2007 (código: 4100), conforme al Manual tarifario vigente.</li>
+                                                    <li>Solicitud de Trámites de Auditorías y Certificaciones - Alimentos y Bebidas (ASS-AYC-FM159) completamente diligenciado y firmado por la persona natural o jurídica responsable del establecimiento.</li>
+                                                    <li>Copia de la Cámara de Comercio.</li>
+                                                    <li>Plano general de la planta indicando claramente las áreas.</li>
+                                                    <li>Para las solicitudes realizadas bajo decreto 60 de 2002 se debe presentar acta con Concepto Sanitario no mayor a tres meses a la fecha en la que se realiza la solicitud.</li>
+                                                    <li>Para los establecimientos competencia de las Entidades Territoriales de Salud se debe adjuntar el soporte de la Autorización Sanitaria emitida por esta entidad y la ultima acta de vista de IVC.</li>
+                                                </ul>
+
+                                                <div style="background: #f8fafc; padding: 15px; border-radius: 8px; margin-top: 15px;">
+                                                    <strong>Nota:</strong> Las solicitudes deben ser radicadas por el interesado de manera virtual en la página web del Invima mediante la siguiente ruta: www.invima.gov.co / Tramites y servicios / Oficina Virtual / Atención al ciudadano / Enviar una nueva solicitud / Auditorias, Visitas y Certificaciones I Nacionales e Internacionales y sus correcciones. Diligenciar el formulario seleccionando la opción "Plantas de beneficio, desposte, desprese o acondicionamiento de carne y productos cárnicos comestibles", la documentación completa debe ser radicada en formato PDF siguiendo las indicaciones descritas en el instructivo del formulario. También se podrán utilizar otros canales que el Invima establezca para tal fin.
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="tab-pane" id="establecimientos">
+                                            <div class="tab-description">
+                                                <h4>Listados de Establecimientos Autorizados:</h4>
+
+                                                <div class="listings-grid">
+                                                    <div class="listing-item">
+                                                        <h5>Inspectores auxiliares aprobados y reconocidos por el Invima</h5>
+                                                        <p>Listado de inspectores auxiliares certificados para realizar inspecciones sanitarias.</p>
+                                                    </div>
+
+                                                    <div class="listing-item">
+                                                        <h5>Autorizaciones de Distribución de carne y productos cárnicos comestibles</h5>
+                                                        <p>Establecimientos autorizados para la distribución de productos cárnicos.</p>
+                                                    </div>
+
+                                                    <div class="listing-item">
+                                                        <h5>Plantas de beneficio, desposte, desprese y acondicionadores autorizados por el Invima</h5>
+                                                        <p>Plantas procesadoras de carne autorizadas bajo el Decreto 1500 de 2007.</p>
+                                                    </div>
+
+                                                    <div class="listing-item">
+                                                        <h5>Plantas de beneficio y desposte (ovino, caprino, equino, conejos y avestruces) autorizadas por el Invima</h5>
+                                                        <p>Plantas especializadas en especies menores autorizadas por el Invima.</p>
+                                                    </div>
+
+                                                    <div class="listing-item">
+                                                        <h5>Plantas de beneficio, desposte, desprese y acondicionadores que no se encuentran en funcionamiento</h5>
+                                                        <p>Establecimientos autorizados pero actualmente inactivos.</p>
+                                                    </div>
+
+                                                    <div class="listing-item">
+                                                        <h5>Plantas seleccionadas por los planes de racionalización departamentales</h5>
+                                                        <p>Plantas incluidas en programas de racionalización sanitaria departamental.</p>
+                                                    </div>
+
+                                                    <div class="listing-item">
+                                                        <h5>Plantas autorizadas para el sacrificio de inmunocastrados</h5>
+                                                        <p>Establecimientos especializados en el sacrificio de animales inmunocastrados.</p>
+                                                    </div>
+
+                                                    <div class="listing-item">
+                                                        <h5>Listado de plantas de beneficio, desposte, desprese, de acondicionamiento y centros de almacenamiento de carne y productos cárnicos comestibles certificados con el Sistema HACCP</h5>
+                                                        <p>Establecimientos certificados bajo el sistema HACCP para garantizar la inocuidad alimentaria.</p>
+                                                    </div>
+                                                </div>
+
+                                                <h4 style="margin-top: 30px;">Otros Datos:</h4>
+
+                                                <div class="other-data">
+                                                    <div class="data-item">
+                                                        <h5>Datos del consumo de carne bovinos y porcinos por departamento y municipio</h5>
+                                                        <p>Estadísticas de consumo de carne por región geográfica en Colombia.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="tab-pane" id="normatividad">
+                                            <div class="tab-description">
+                                                <h4>Resoluciones</h4>
+                                                <div class="regulations-list">
+                                                    <div class="regulation-item">
+                                                        <strong>Resolución 2024014710 de 2024</strong>
+                                                        <p>"Por la cual se actualiza el procedimiento para la obtención de la autorización sanitaria y registro por parte de plantas de beneficio animal, desposte, desprese y de acondicionamiento de carne y productos cárnicos comestibles ante el Instituto Nacional de Vigilancia de Medicamentos y Alimentos – Invima, se emiten los lineamientos de los artículos 2, 6, 10 y 11 del Decreto 2016 de 2023 y se dictan otras disposiciones".</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Resolución No. 2021043230 del 29 de septiembre de 2021</strong>
+                                                        <p>"Por la cual se establece el procedimiento para la obtención de la autorización sanitaria y registro, ante el Instituto Nacional de Vigilancia de Medicamentos y Alimentos – INVIMA, por parte de las plantas de beneficio animal, desposte, desprese y acondicionadores de carne y productos cárnicos comestibles"</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Resolución 2020037814 del 04 de noviembre de 2020</strong>
+                                                        <p>"Por la cual se modifica la Resolución 2019049081 de 2019, mediante la cual se establecen los lineamientos para la emisión del concepto sanitario en plantas de beneficio, desposte y desprese por parte del Invima, y para el expendio, distribución, almacenamiento y transporte de carne y/o productos cárnicos comestibles por parte de los Entes Territoriales de Salud y se dictan otras disposiciones"</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Resolución 2020012659 del 1 de abril de 2020</strong>
+                                                        <p>"Por la cual se modifica parcialmente la resolución No 2019055962 del 10 de diciembre de 2019".</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Resolución 2019055962 de 2019</strong>
+                                                        <p>"Por la cual se adopta la guía de transporte y destino de la carne y productos cárnicos comestibles provenientes de plantas de beneficio, desposte, desprese, acondicionamiento, de establecimientos de almacenamiento y/o distribución e importadores de carne y productos cárnicos comestibles"</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Resolución 2019049081 de 2019</strong>
+                                                        <p>"Por la cual se establecen los lineamientos para la emisión del concepto sanitario en plantas de beneficio, desposte y desprese por parte del INVIMA, y para expendio, distribución, almacenamiento y transporte de carne y/o productos cárnicos comestibles por parte de los Entes Territoriales de Salud y se dictan otras disposiciones."</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Resolución 2016037912 de 2016</strong>
+                                                        <p>Por el cual se establecen los lineamientos para la inscripción y autorización sanitaria ante el Invima, de los establecimientos acondicionadores de carne y productos cárnicos comestibles</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Resolución 2016037870 de 2016</strong>
+                                                        <p>Por la cual se establece el procedimiento para la asignación de inspectores auxiliares como apoyo del inspector oficial en plantas de beneficio animal</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Resolución 3753 De 2013</strong>
+                                                        <p>Por la cual se definen los lineamientos técnicos para la formulación de planes de acción de inspección, vigilancia y control de la carne y productos cárnicos comestibles a lo largo de la cadena y se dictan otras disposiciones.</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Resolución 242 de 2013</strong>
+                                                        <p>Por la cual se establecen los requisitos sanitarios para el funcionamiento de las plantas de beneficio de aves de corral, desprese y almacenamiento, comercialización, expendio, transporte, importación o exportación de carne y productos cárnicos comestibles</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Resolución 241 de 2013</strong>
+                                                        <p>Por la cual se establecen los requisitos sanitarios que deben cumplir las plantas especiales de beneficio de aves de corral</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Resolución 240 de 2013</strong>
+                                                        <p>Por la cual se establecen los requisitos sanitarios para el funcionamiento de las plantas de beneficio animal de las especies bovina, bufalina y porcina, plantas de desposte y almacenamiento, comercialización, expendio, transporte, importación o exportación de carne y productos cárnicos comestibles.</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Resolución 562 de 2016</strong>
+                                                        <p>Por la cual se establece el reglamento técnico sobre los requisitos sanitarios y de inocuidad de la carne de chigüiro (Hydrochoerus hydrochaeris), destinada para el consumo humano y las disposiciones para su beneficio, desposte, almacenamiento, comercialización, expendio, transporte, importación o exportación</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Resolución 3009 de 2010</strong>
+                                                        <p>Por la cual se establece el reglamento técnico sobre los requisitos sanitarios y de inocuidad de la carne proveniente del orden Crocodylia destinada para el consumo humano y las disposiciones para su beneficio, desposte, almacenamiento, comercialización, expendio, transporte, importación o exportación.</p>
+                                                    </div>
+                                                </div>
+
+                                                <h4 style="margin-top: 40px;">Decretos</h4>
+                                                <div class="regulations-list">
+                                                    <div class="regulation-item">
+                                                        <strong>Decreto 2016 de 2023</strong>
+                                                        <p>"Por el cual se modifica el decreto 1500 de 2007 y el Decreto 2270 de 2012 en relación con el Sistema Oficial de Inspección, Vigilancia y Control de la Carne y Productos Cárnicos Comestibles y se dictan otras disposiciones."</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Decreto 1975 de 2019</strong>
+                                                        <p>"Por el cual se adoptan medidas en salud pública en relación con las plantas de beneficio animal, de desposte y desprese y se dictan otras disposiciones."</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Decreto 1282 de 2016</strong>
+                                                        <p>Por el cual se establece el trámite para la obtención de la autorización sanitaria provisional y se dictan otras disposiciones.</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Decreto 1362 De 2012</strong>
+                                                        <p>Por el cual se crea la Comisión Nacional Intersectorial para la Coordinación y Orientación Superior del Beneficio de Animales Destinados para el Consumo Humano.</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Decreto 2270 de 2012</strong>
+                                                        <p>Por el cual se modifica el Decreto 1500 de 2007, modificado por los Decretos 2965 de 2008,2380, 4131, 4974 de 2009, 3961 de 2011, 917 de 2012 y se dictan otras disposiciones.</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Decreto 1500 de 2007</strong>
+                                                        <p>Por el cual se establece el reglamento técnico a través del cual se crea el Sistema Oficial de Inspección, Vigilancia y Control de la Carne, Productos Cárnicos Comestibles y Derivados Cárnicos, destinados para el Consumo Humano y los requisitos sanitarios y de inocuidad que se deben cumplir en su producción primaria, beneficio, desposte, desprese, procesamiento, almacenamiento, transporte, comercialización, expendio, importación o exportación.</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Decreto 1036 de 1991</strong>
+                                                        <p>Por el cual se subroga el Capítulo 1 del Título 1 del Decreto Número 2278 de agosto 2 de 1982.</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Decreto 2278 de 1982</strong>
+                                                        <p>Por el cual se reglamenta parcialmente el título V de la ley 09 de 1979 en cuanto al sacrificio de animales de abasto público para consumo humano y el procesamiento, transporte y comercialización de su carne.</p>
+                                                    </div>
+                                                </div>
+
+                                                <h4 style="margin-top: 40px;">Leyes</h4>
+                                                <div class="regulations-list">
+                                                    <div class="regulation-item">
+                                                        <strong>Ley 9 de 1979</strong>
+                                                        <p>Por la cual se dictan Medidas Sanitarias.</p>
+                                                    </div>
+                                                </div>
+
+                                                <h4 style="margin-top: 40px;">Circulares</h4>
+                                                <div class="regulations-list">
+                                                    <div class="regulation-item">
+                                                        <strong>Circular 4000-476-2024</strong>
+                                                        <p>Verificación de rotulado durante las actividades de inspección, vigilancia y control en sitios de control en primera barrera y emisión de guía de transporte de carne o documento equivalente por parte de Importadores de Carne y/o Productos Cárnicos Comestibles</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Circular 4000-494-2024</strong>
+                                                        <p>Alcance a la Circular Externa DAB 4150-10264-19, con el fin de aclarar el requisito de autorización para capacitadores de manipuladores de carne y productos cárnicos comestibles</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Circular No. 4000-0077-2024</strong>
+                                                        <p>Autorización sanitaria para el funcionamiento de plantas de beneficio animal de carácter público bajo Decreto 1500 de 2007 y Decreto 2016 de 2023</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Circular 4000-0177-23</strong>
+                                                        <p>Aclaraciones sobre la aplicación de los requisitos de la Resolución 810 de 2021 y 2492 de 2022 para carne cruda empacada</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Circular 4000-0265-2021</strong>
+                                                        <p>Aclaraciones frente a la aplicación de la Resolución 2690 de 2015 en plantas de beneficio animal, desposte, desprese y de acondicionamiento de carne y productos cárnicos comestibles.</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Circular 01 del 19 de octubre de 2020</strong>
+                                                        <p>"Por la cual se establecen los procedimientos de movilización y recepción de animales de zonas de alta vigilancia y protección de fiebre aftosa y del procesamiento de carne y su despacho</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Circular conjunta Ica, Ponal e Invima 1000-121-20</strong>
+                                                        <p>Lineamientos para los Comités Departamentales o Regionales constituidos por la Resolución 3753 de 2013 del Ministerio de Salud y Protección Social para el control de la clandestinidad e ilegalidad en la cadena cárnica.</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Circular 4000 2623- 2020</strong>
+                                                        <p>"Manejo de la sangre de origen animal de abasto público para consumo humano"</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Circular 4200-2512-2020</strong>
+                                                        <p>Aclaraciones para Comprobación- cierre de GSMI</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Circular 1000-096-20</strong>
+                                                        <p>Aclaraciones frente al Decreto 457 de 2020 expedido por el Gobierno Nacional "Por el cual se imparten instrucciones en virtud de la emergencia sanitaria generada por la pandemia del coronavirus COVID-19 y el mantenimiento del orden público" en lo relacionado con plantas de beneficio animal, desprese, desposte y acondicionadores.</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Circular 4200-2335-2020</strong>
+                                                        <p>"Reporte de días y horarios de proceso de las plantas de beneficio animal autorizadas, ante el decreto 457 de 2020 expedido por el ministerio del interior "por el cual se imparten instrucciones en virtud de la emergencia sanitaria generada por la pandemia del coronavirus COVID – 19 y el mantenimiento del orden público"</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Circular 4000-0071-20</strong>
+                                                        <p>"Manejo y disposición de decomisos".</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Circular 4200-9978-2019</strong>
+                                                        <p>"Actividades de inspección, vigilancia y control ante posible ingreso de manera ilegal al país de carne, productos cárnicos comestibles o derivados cárnicos procesados en Rusia y procedentes de la República Bolivariana de Venezuela dirigido a ETS".</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Circular 4200-10003-2019</strong>
+                                                        <p>"Actividades de inspección, vigilancia y control ante posible ingreso de manera ilegal al país de carne, productos cárnicos comestibles o derivados cárnicos procesados en Rusia y procedentes de la República Bolivariana de Venezuela dirigido a funcionarios que realizan IVC en Plantas de beneficio, desposte, desprese y acondicionamiento".</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Circular externa (03) conjunta de 2019 ICA, INVIMA, DIAN y Policia Nacional</strong>
+                                                        <p>"Procedimiento para la incautación, aprehensión, actividades de inspección, vigilancia y control a lo largo de la cadena agropecuaria, así como el decomiso y disposición final de animales, productos alimenticios de origen animal y productos vegetales frescos y semillas (sexual y asexual) que ingresen de manera ilegal al país".</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Circular Externa (02) Conjunta de 2019 ICA e INVIMA</strong>
+                                                        <p>"Comprobación, Seguimiento Y Control Obligatorio de las guías sanitarias de movilización interna de animales (GSMI) expedidas para el transporte de animales con destino a planta de beneficio animal".</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Circular 400-1289-13</strong>
+                                                        <p>[Contenido no especificado]</p>
+                                                    </div>
+                                                </div>
+
+                                                <h4 style="margin-top: 40px;">Comunicados</h4>
+                                                <div class="regulations-list">
+                                                    <div class="regulation-item">
+                                                        <strong>Comunicado 4000-0006-2023</strong>
+                                                        <p>Responsabilidad de las alcadías y tenedores respecto a salvaguardar la información en cambios de administración u operador</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Comunicado Externo DAB No 4000-0057-2021</strong>
+                                                        <p>Términos de cumplimiento de lo establecido en las Resoluciones 2019049081 de 2019 y 2020037814 de 2020 para las plantas de beneficio animal, desprese y desposte cobijadas por el Decreto 1975 de 2019.</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Comunicado 4000-2971-20</strong>
+                                                        <p>Orientación para inspección, vigilancia y control de transporte, expendios y comercializadores de carne y productos cárnicos comestibles.</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Comunicado 4200-2863-20</strong>
+                                                        <p>Recomendaciones preventivas para el control del contagio del COVID 19 en plantas de beneficio animal, despostes, despreses y acondicionadores de carne y productos cárnicos comestibles</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Comunicado 4200-2656-20</strong>
+                                                        <p>Aclaraciones de PBA, desposte, desprese y acondicionadores que fueron cerradas, verificación de legalidad de carne y productos cárnicos comestibles</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Comunicado 4200-2636-20</strong>
+                                                        <p>Actividades de comercialización de alimentos bajo la modalidad de domicilios – Puerta a Puerta</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Comunicado 4200-1217-20</strong>
+                                                        <p>aclaraciones de la Inspección, Vigilancia y Control para acondicionadores de carne y productos cárnicos comestibles</p>
+                                                    </div>
+
+                                                    <div class="regulation-item">
+                                                        <strong>Comunicado 4200-1357-19</strong>
+                                                        <p>Guía para el rotulado o etiquetado de Carne y Productos Carnicos comestibles en plantas debeneficio animal, desposte, desprese y acondicionadores.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </t>
+                            <t t-elif="subpage == 'bebidas-alcoholicas'">
+                                <p>Información sobre bebidas alcohólicas.</p>
+                            </t>
+                            <t t-elif="subpage == 'pesca-y-acuicultura'">
+                                <p>Información sobre pesca y acuicultura.</p>
+                            </t>
+                            <t t-elif="subpage == 'otros-alimentos-y-bebidas'">
+                                <p>Información sobre otros alimentos y bebidas.</p>
+                            </t>
+                            <t t-elif="subpage == 'sala-especializada'">
+                                <p>Información sobre sala especializada.</p>
+                            </t>
+                            <t t-elif="subpage == 'plan-nacional-de-ivc'">
+                                <p>Información sobre plan nacional de IVC.</p>
+                            </t>
+                            <t t-elif="subpage == 'entidades-territoriales'">
+                                <p>Información sobre entidades territoriales.</p>
+                            </t>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </t>
+    </template>
+</odoo>

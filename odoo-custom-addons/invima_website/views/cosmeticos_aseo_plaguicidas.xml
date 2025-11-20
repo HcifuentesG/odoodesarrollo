@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="cosmeticos_aseo_plaguicidas">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'cosmeticos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="content-card hero-card hero-cosmeticos">
+                        <div class="text-center">
+                            <img src="/invima_website/static/src/img/icons/cosmeticos_color.png" alt="Cosméticos" class="hero-icon" style="background: rgba(255,255,255,0.9); border-radius: 12px; padding: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.3);"/>
+                            <h1 style="color: white; margin-bottom: 1rem;">Cosméticos, aseo, plaguicidas y productos de higiene doméstica</h1>
+                            <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem; max-width: 640px; margin: 0 auto;">
+                                Información y requisitos para fabricación, importación y comercialización con buenas prácticas y control sanitario
+                            </p>
+                        </div>
+                    </div>
+                    <div class="content-card fade-in-up">
+                        <div class="content-card-header">
+                            <h2 class="content-card-title">
+                                <img src="/invima_website/static/src/bootstrap-icons/info-circle.svg" alt="Info" class="content-icon icon-cosmeticos"/>
+                                Información General
+                            </h2>
+                        </div>
+                        <div class="content-card-description">
+                            <p>Información sobre cosméticos, productos de aseo, plaguicidas de uso doméstico y salud pública, higiene doméstica y absorbentes de higiene personal.</p>
+                            <div class="info-box">
+                                <img src="/invima_website/static/src/bootstrap-icons/shield-check.svg" alt="Protección" class="info-box-icon icon-cosmeticos"/>
+                                <div class="info-box-content">
+                                    <div class="info-box-title">Buenas prácticas y control</div>
+                                    <div class="info-box-text">Requisitos y lineamientos para fabricación, importación y comercialización.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-card fade-in-up">
+                        <div class="content-card-header">
+                            <h2 class="content-card-title">
+                                <img src="/invima_website/static/src/bootstrap-icons/grid-3x3-gap.svg" alt="Categorías" class="content-icon icon-cosmeticos"/>
+                                Categorías de Productos
+                            </h2>
+                        </div>
+                        <div class="feature-grid">
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/droplet.svg" alt="Cosméticos" class="feature-icon icon-cosmeticos"/>
+                                <div class="feature-title">Cosméticos</div>
+                                <div class="feature-description">Definiciones, trámites y requisitos.</div>
+                                <a href="/cosmeticos-aseo-plaguicidas/cosmeticos" class="btn btn-outline-cosmeticos btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/shield-exclamation.svg" alt="Plaguicidas" class="feature-icon icon-cosmeticos"/>
+                                <div class="feature-title">Plaguicidas</div>
+                                <div class="feature-description">Uso doméstico y salud pública.</div>
+                                <a href="/cosmeticos-aseo-plaguicidas/plaguicidas" class="btn btn-outline-cosmeticos btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/clipboard-check.svg" alt="Higiene" class="feature-icon icon-cosmeticos"/>
+                                <div class="feature-title">Higiene doméstica</div>
+                                <div class="feature-description">Absorbentes y productos de higiene personal.</div>
+                                <a href="/cosmeticos-aseo-plaguicidas/higiene" class="btn btn-outline-cosmeticos btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/exclamation-triangle.svg" alt="Ácidos" class="feature-icon icon-cosmeticos"/>
+                                <div class="feature-title">Registro de Ácidos</div>
+                                <div class="feature-description">Control de venta de ácidos.</div>
+                                <a href="/cosmeticos-aseo-plaguicidas/registro-acidos" class="btn btn-outline-cosmeticos btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/question-circle.svg" alt="FAQ" class="feature-icon icon-cosmeticos"/>
+                                <div class="feature-title">Preguntas Frecuentes</div>
+                                <div class="feature-description">Respuestas a inquietudes comunes.</div>
+                                <a href="/cosmeticos-aseo-plaguicidas/preguntas-frecuentes" class="btn btn-outline-cosmeticos btn-sm mt-3">Explorar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+</odoo>

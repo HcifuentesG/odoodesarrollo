@@ -1,0 +1,224 @@
+<odoo>
+
+    <!-- Dispositivos Médicos Main Page -->
+    <template id="dispositivos_medicos">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <!-- SIDEBAR -->
+                <t t-set="category" t-value="'dispositivos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <!-- MAIN CONTENT -->
+                <div class="main-content">
+                    <div class="content-card fade-in-up">
+                        <div class="content-card-header">
+                            <h2 class="content-card-title">
+                                <img src="/invima_website/static/src/bootstrap-icons/info-circle.svg" alt="Info" class="content-icon icon-dispositivos"/>
+                                Información General
+                            </h2>
+                        </div>
+                        <div class="content-card-description">
+                            <p>Información general sobre dispositivos médicos, equipos biomédicos y reactivos de diagnóstico in vitro.</p>
+                            <div class="info-box">
+                                <img src="/invima_website/static/src/bootstrap-icons/shield-check.svg" alt="Protección" class="info-box-icon icon-dispositivos"/>
+                                <div class="info-box-content">
+                                    <div class="info-box-title">Uso seguro y regulado</div>
+                                    <div class="info-box-text">Lineamientos técnicos y regulatorios para garantizar seguridad y desempeño clínico.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-card fade-in-up">
+                        <div class="content-card-header">
+                            <h2 class="content-card-title">
+                                <img src="/invima_website/static/src/bootstrap-icons/grid-3x3-gap.svg" alt="Categorías" class="content-icon icon-dispositivos"/>
+                                Categorías de Productos
+                            </h2>
+                        </div>
+                        <div class="feature-grid">
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/file-earmark-medical.svg" alt="General" class="feature-icon icon-dispositivos"/>
+                                <div class="feature-title">Información General</div>
+                                <div class="feature-description">Marco normativo y procedimientos generales.</div>
+                                <a href="/productos-vigilados/dispositivos-medicos" class="btn btn-outline-dispositivos btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/cpu.svg" alt="Equipos" class="feature-icon icon-dispositivos"/>
+                                <div class="feature-title">Dispositivos y Equipos Biomédicos</div>
+                                <div class="feature-description">Clasificación, registro y control.</div>
+                                <a href="/productos-vigilados/dispositivos-medicos/dispositivos-medicos-equipos-biomedicos" class="btn btn-outline-dispositivos btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/file-earmark-medical.svg" alt="IVD" class="feature-icon icon-dispositivos"/>
+                                <div class="feature-title">Reactivos de Diagnóstico In Vitro</div>
+                                <div class="feature-description">Lineamientos y requisitos.</div>
+                                <a href="/productos-vigilados/dispositivos-medicos/reactivos-diagnostico-in-vitro" class="btn btn-outline-dispositivos btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/heart-pulse.svg" alt="Anatómicos" class="feature-icon icon-dispositivos"/>
+                                <div class="feature-title">Componentes Anatómicos</div>
+                                <div class="feature-description">Procesos y requisitos.</div>
+                                <a href="/productos-vigilados/dispositivos-medicos/componentes-anatomicos" class="btn btn-outline-dispositivos btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/clipboard-check.svg" alt="Sala" class="feature-icon icon-dispositivos"/>
+                                <div class="feature-title">Sala Especializada</div>
+                                <div class="feature-description">Procesos administrativos.</div>
+                                <a href="/productos-vigilados/dispositivos-medicos/sala-especializada-dispositivos-reactivos" class="btn btn-outline-dispositivos btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/exclamation-triangle.svg" alt="DMVND" class="feature-icon icon-dispositivos"/>
+                                <div class="feature-title">Vitales No Disponibles</div>
+                                <div class="feature-description">Listado y gestión.</div>
+                                <a href="/productos-vigilados/dispositivos-medicos/dispositivos-medicos-vitales-no-disponibles" class="btn btn-outline-dispositivos btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/database.svg" alt="DDMYOT" class="feature-icon icon-dispositivos"/>
+                                <div class="feature-title">Base de Datos DDMYOT</div>
+                                <div class="feature-description">Consulta y codificación.</div>
+                                <a href="/productos-vigilados/dispositivos-medicos/base-datos-ddmyot" class="btn btn-outline-dispositivos btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/code-square.svg" alt="Estándar" class="feature-icon icon-dispositivos"/>
+                                <div class="feature-title">Estándar Semántico</div>
+                                <div class="feature-description">Codificación y interoperabilidad.</div>
+                                <a href="/productos-vigilados/dispositivos-medicos/estandar-semantico-codificacion-dispositivos" class="btn btn-outline-dispositivos btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/file-earmark-medical.svg" alt="Investigación" class="feature-icon icon-dispositivos"/>
+                                <div class="feature-title">Investigación Clínica</div>
+                                <div class="feature-description">Ensayos y autorizaciones.</div>
+                                <a href="/productos-vigilados/dispositivos-medicos/investigacion-clinica" class="btn btn-outline-dispositivos btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/question-circle.svg" alt="FAQ" class="feature-icon icon-dispositivos"/>
+                                <div class="feature-title">Preguntas Frecuentes</div>
+                                <div class="feature-description">Respuestas y guías rápidas.</div>
+                                <a href="/productos-vigilados/dispositivos-medicos/preguntas-frecuentes-dispositivos" class="btn btn-outline-dispositivos btn-sm mt-3">Explorar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="apps-grid">
+                        <div class="row justify-content-center">
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/dispositivos-medicos" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-stethoscope"/>
+                                    </div>
+                                    <h5>General</h5>
+                                    <p>Información general sobre dispositivos médicos.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/dispositivos-medicos/dispositivos-medicos-equipos-biomedicos" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-stethoscope"/>
+                                    </div>
+                                    <h5>Dispositivos Médicos y Equipos Biomédicos</h5>
+                                    <p>Información sobre dispositivos médicos y equipos biomédicos.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/dispositivos-medicos/reactivos-diagnostico-in-vitro" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-vial"/>
+                                    </div>
+                                    <h5>Reactivos de Diagnóstico In Vitro</h5>
+                                    <p>Información sobre reactivos de diagnóstico in vitro.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/dispositivos-medicos/componentes-anatomicos" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-heart"/>
+                                    </div>
+                                    <h5>Componentes Anatómicos</h5>
+                                    <p>Información sobre componentes anatómicos.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/dispositivos-medicos/sala-especializada-dispositivos-reactivos" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-gavel"/>
+                                    </div>
+                                    <h5>Sala Especializada</h5>
+                                    <p>Información sobre procesos especializados en dispositivos médicos.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/dispositivos-medicos/dispositivos-medicos-vitales-no-disponibles" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-times-circle"/>
+                                    </div>
+                                    <h5>Dispositivos Médicos Vitales No Disponibles</h5>
+                                    <p>Información sobre dispositivos médicos vitales no disponibles.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/dispositivos-medicos/base-datos-ddmyot" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-database"/>
+                                    </div>
+                                    <h5>Base de Datos DDMYOT</h5>
+                                    <p>Información sobre la base de datos DDMYOT.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/dispositivos-medicos/estandar-semantico-codificacion-dispositivos" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-code"/>
+                                    </div>
+                                    <h5>Estándar Semántico y Codificación</h5>
+                                    <p>Información sobre estándares semánticos y codificación.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/dispositivos-medicos/investigacion-clinica" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-microscope"/>
+                                    </div>
+                                    <h5>Investigación Clínica</h5>
+                                    <p>Información sobre investigación clínica.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/dispositivos-medicos/preguntas-frecuentes-dispositivos" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-question-circle"/>
+                                    </div>
+                                    <h5>Preguntas Frecuentes</h5>
+                                    <p>Preguntas frecuentes sobre dispositivos médicos.</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <!-- Dispositivos Médicos Subpages -->
+    <template id="dispositivos_dispositivos_medicos_equipos_biomedicos">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'dispositivos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="content-card hero-card hero-dispositivos">
+                        <div class="text-center">
+                            <img src="/invima_website/static/src/img/icons/dispositivos_color.png" alt="Dispositivos" class="hero-icon" style="background: rgba(255,255,255,0.9); border-radius: 12px; padding: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.3);"/>
+                            <h1 style="color: white; margin-bottom: 1rem;">Dispositivos Médicos y Equipos Biomédicos</h1>
+                        </div>
+                    </div>
+                    <div class="page-content">
+                        <p>Información sobre dispositivos médicos y equipos biomédicos.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+</odoo>

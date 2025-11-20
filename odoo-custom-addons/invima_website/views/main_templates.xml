@@ -1,0 +1,96 @@
+<odoo>
+    <!-- Main Page -->
+    <template id="productos_vigilados">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <!-- SIDEBAR -->
+                <div class="invima-sidebar">
+                    <div class="sidebar-section">
+                        <h2 class="section-title">
+                            <i class="fa fa-eye"/> Productos Vigilados
+                        </h2>
+
+                        <ul class="categories-list">
+                            <li class="category-item category-alimentos">
+                                <a href="/productos-vigilados/alimentos" class="category-link">
+                                    <img src="/invima_website/static/src/img/icons/alimentos_color.png" alt="Alimentos" class="category-icon"/>
+                                    <span class="category-text">Alimentos y<br/>bebidas</span>
+                                </a>
+                            </li>
+
+                            <li class="category-item category-medicamentos">
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos" class="category-link">
+                                    <img src="/invima_website/static/src/img/icons/medicamentos_azul_grande.png" alt="Medicamentos" class="category-icon"/>
+                                    <span class="category-text">Medicamentos y<br/>Productos Biológicos</span>
+                                </a>
+                            </li>
+
+                            <li class="category-item category-cosmeticos">
+                                <a href="/cosmeticos-aseo-plaguicidas" class="category-link">
+                                    <img src="/invima_website/static/src/img/icons/cosmeticos_color.png" alt="Cosméticos" class="category-icon"/>
+                                    <span class="category-text">Cosméticos, Aseo,<br/>Plaguicidas...</span>
+                                </a>
+                            </li>
+
+                            <li class="category-item category-dispositivos">
+                                <a href="/productos-vigilados/dispositivos-medicos" class="category-link">
+                                    <img src="/invima_website/static/src/img/icons/dispositivos_color.png" alt="Dispositivos" class="category-icon"/>
+                                    <span class="category-text">Dispositivos<br/>Médicos</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- MAIN CONTENT -->
+                <div class="main-content">
+                    <div class="page-header">
+                        <h1>Productos Vigilados</h1>
+                        <p>Selecciona la categoría de productos que deseas consultar</p>
+                    </div>
+
+                    <div class="apps-grid">
+                        <div class="cards-grid-2x2">
+                             <div class="card-item">
+                                 <a href="/productos-vigilados/alimentos" class="invima-app-card">
+                                     <div class="app-icon">
+                                         <img src="/invima_website/static/src/img/icons/alimentos_color.png" alt="Alimentos" class="category-icon"/>
+                                     </div>
+                                     <h5>Alimentos y Bebidas</h5>
+                                     <p>Consulta aquí los requisitos para obtener tu registro sanitario y comercializar tus productos.</p>
+                                 </a>
+                             </div>
+                             <div class="card-item">
+                                 <a href="/productos-vigilados/medicamentos-y-productos-biologicos" class="invima-app-card">
+                                     <div class="app-icon">
+                                         <img src="/invima_website/static/src/img/icons/medicamentos_azul_grande.png" alt="Medicamentos" class="category-icon"/>
+                                     </div>
+                                     <h5>Medicamentos y Productos Biológicos</h5>
+                                     <p>Lineamientos y requisitos para garantizar calidad, seguridad y eficacia de productos farmacéuticos.</p>
+                                 </a>
+                             </div>
+                             <div class="card-item">
+                                 <a href="/cosmeticos-aseo-plaguicidas" class="invima-app-card">
+                                     <div class="app-icon">
+                                         <img src="/invima_website/static/src/img/icons/cosmeticos_color.png" alt="Cosméticos" class="category-icon"/>
+                                     </div>
+                                     <h5>Cosméticos, Aseo, Plaguicidas y Productos de higiene doméstica</h5>
+                                     <p>Requisitos y normativas para fabricación, importación y comercialización en Colombia.</p>
+                                 </a>
+                             </div>
+                             <div class="card-item">
+                                 <a href="/productos-vigilados/dispositivos-medicos" class="invima-app-card">
+                                     <div class="app-icon">
+                                         <img src="/invima_website/static/src/img/icons/dispositivos_color.png" alt="Dispositivos" class="category-icon"/>
+                                     </div>
+                                     <h5>Dispositivos Médicos</h5>
+                                     <p>Requisitos, trámites y lineamientos para uso seguro y regulado en el territorio nacional.</p>
+                                 </a>
+                             </div>
+                         </div>
+                     </div>
+                </div>
+            </div>
+        </t>
+    </template>
+</odoo>

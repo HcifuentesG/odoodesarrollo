@@ -1,0 +1,482 @@
+<odoo>
+
+    <!-- Medicamentos Main Page -->
+    <template id="medicamentos_productos_biologicos">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <!-- SIDEBAR -->
+                <t t-set="category" t-value="'medicamentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <!-- MAIN CONTENT -->
+                <div class="main-content">
+                    <div class="page-header">
+                        <h1>Medicamentos y Productos Biológicos</h1>
+                    </div>
+                    <div class="content-card fade-in-up">
+                        <div class="content-card-header">
+                            <h2 class="content-card-title">
+                                <img src="/invima_website/static/src/bootstrap-icons/info-circle.svg" alt="Info" class="content-icon icon-medicamentos"/>
+                                Información General
+                            </h2>
+                        </div>
+                        <div class="content-card-description">
+                            <p>Acceso a información sobre medicamentos, vacunas, gases medicinales, radiofármacos, productos biológicos, biotecnológicos, fitoterapéuticos y suplementos dietarios.</p>
+                            <div class="info-box">
+                                <img src="/invima_website/static/src/bootstrap-icons/shield-check.svg" alt="Protección" class="info-box-icon icon-medicamentos"/>
+                                <div class="info-box-content">
+                                    <div class="info-box-title">Calidad, seguridad y eficacia</div>
+                                    <div class="info-box-text">Lineamientos técnicos y regulatorios para garantizar el uso seguro de los productos farmacéuticos en Colombia.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-card fade-in-up">
+                        <div class="content-card-header">
+                            <h2 class="content-card-title">
+                                <img src="/invima_website/static/src/bootstrap-icons/grid-3x3-gap.svg" alt="Categorías" class="content-icon icon-medicamentos"/>
+                                Categorías de Productos
+                            </h2>
+                        </div>
+                        <div class="feature-grid">
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/file-earmark-medical.svg" alt="General" class="feature-icon icon-medicamentos"/>
+                                <div class="feature-title">Información General</div>
+                                <div class="feature-description">Marco normativo y procedimientos generales aplicables.</div>
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos" class="btn btn-outline-info btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/capsule.svg" alt="Síntesis" class="feature-icon icon-medicamentos"/>
+                                <div class="feature-title">Medicamentos de Síntesis y Biológicos</div>
+                                <div class="feature-description">Requisitos de registro y control.</div>
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/medicamentos-de-sintesis-quimica-y-biologicos" class="btn btn-outline-info btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/clipboard-check.svg" alt="Bioequivalencia" class="feature-icon icon-medicamentos"/>
+                                <div class="feature-title">Bioequivalencia</div>
+                                <div class="feature-description">Estudios y lineamientos técnicos.</div>
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/bioequivalencia" class="btn btn-outline-info btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/exclamation-triangle.svg" alt="Desabastecimientos" class="feature-icon icon-medicamentos"/>
+                                <div class="feature-title">Desabastecimientos</div>
+                                <div class="feature-description">Gestión de riesgo y comunicaciones.</div>
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/desabastecimientos" class="btn btn-outline-info btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/exclamation-triangle.svg" alt="MVND" class="feature-icon icon-medicamentos"/>
+                                <div class="feature-title">Vitales No Disponibles</div>
+                                <div class="feature-description">Autorizaciones y listados.</div>
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/medicamentos-vitales-no-disponibles" class="btn btn-outline-info btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/droplet.svg" alt="Homeopáticos" class="feature-icon icon-medicamentos"/>
+                                <div class="feature-title">Homeopáticos y Fitoterapéuticos</div>
+                                <div class="feature-description">Trámites y requisitos.</div>
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/medicamentos-homeopaticos-fitoterapicos-suplementos" class="btn btn-outline-info btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/clipboard-check.svg" alt="Sala" class="feature-icon icon-medicamentos"/>
+                                <div class="feature-title">Sala Especializada</div>
+                                <div class="feature-description">Procesos administrativos.</div>
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/sala-especializada-medicamentos-sintesis" class="btn btn-outline-info btn-sm mt-3">Explorar</a>
+                            </div>
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/file-code.svg" alt="Normatividad" class="feature-icon icon-medicamentos"/>
+                                <div class="feature-title">Normatividad</div>
+                                <div class="feature-description">Compilación de normas aplicables.</div>
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/normatividad-medicamentos" class="btn btn-outline-info btn-sm mt-3">Explorar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="apps-grid">
+                        <div class="row justify-content-center">
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-pills"/>
+                                    </div>
+                                    <h5>General</h5>
+                                    <p>Información general sobre medicamentos y productos biológicos.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/medicamentos-de-sintesis-quimica-y-biologicos" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-pills"/>
+                                    </div>
+                                    <h5>Medicamentos de Síntesis Química y Biológicos</h5>
+                                    <p>Información sobre medicamentos de síntesis química y productos biológicos.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/sala-especializada-medicamentos-sintesis" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-gavel"/>
+                                    </div>
+                                    <h5>Sala Especializada de Medicamentos</h5>
+                                    <p>Información sobre procesos especializados en medicamentos.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/bioequivalencia" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-balance-scale"/>
+                                    </div>
+                                    <h5>Bioequivalencia</h5>
+                                    <p>Información sobre estudios de bioequivalencia.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/desabastecimientos" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-exclamation-triangle"/>
+                                    </div>
+                                    <h5>Desabastecimientos</h5>
+                                    <p>Información sobre desabastecimientos de medicamentos.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/medicamentos-vitales-no-disponibles" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-times-circle"/>
+                                    </div>
+                                    <h5>Medicamentos Vitales No Disponibles</h5>
+                                    <p>Información sobre medicamentos vitales no disponibles.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/medicamentos-homeopaticos-fitoterapicos-suplementos" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-leaf"/>
+                                    </div>
+                                    <h5>Medicamentos Homeopáticos y Fitoterapéuticos</h5>
+                                    <p>Información sobre medicamentos homeopáticos, fitoterapéuticos y suplementos.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/sala-especializada-fitoterapicos-homeopaticos-suplementos" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-gavel"/>
+                                    </div>
+                                    <h5>Sala Especializada Homeopáticos</h5>
+                                    <p>Información sobre procesos especializados en medicamentos homeopáticos.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/cannabis-medicinal" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-cannabis"/>
+                                    </div>
+                                    <h5>Cannabis Medicinal</h5>
+                                    <p>Información sobre cannabis medicinal.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/articulacion-apoyo-tecnico-modelo-ivc-sanitario" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-handshake"/>
+                                    </div>
+                                    <h5>Articulación y Apoyo Técnico</h5>
+                                    <p>Información sobre articulación y apoyo técnico del modelo IVC sanitario.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/control-de-publicidad" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-ad"/>
+                                    </div>
+                                    <h5>Control de Publicidad</h5>
+                                    <p>Información sobre control de publicidad de medicamentos.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/canales-comunicacion-medicamentos" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-bullhorn"/>
+                                    </div>
+                                    <h5>Canales de Comunicación</h5>
+                                    <p>Información sobre canales de comunicación de medicamentos.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/normatividad-medicamentos" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-file-alt"/>
+                                    </div>
+                                    <h5>Normatividad</h5>
+                                    <p>Normatividad aplicable a medicamentos y productos biológicos.</p>
+                                </a>
+                            </div>
+                            <div class="col-md-6 col-lg-4 mb-4">
+                                <a href="/productos-vigilados/medicamentos-y-productos-biologicos/preguntas-frecuentes-medicamentos" class="invima-app-card">
+                                    <div class="app-icon">
+                                        <i class="fa fa-question-circle"/>
+                                    </div>
+                                    <h5>Preguntas Frecuentes</h5>
+                                    <p>Preguntas frecuentes sobre medicamentos.</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <!-- Medicamentos Subpages -->
+    <template id="medicamentos_bioequivalencia">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'medicamentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="page-header">
+                        <h1>Bioequivalencia</h1>
+                    </div>
+                    <div class="page-content">
+                        <p>Información sobre bioequivalencia de medicamentos.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="medicamentos_cannabis_medicinal">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'medicamentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="page-header">
+                        <h1>Cannabis Medicinal</h1>
+                    </div>
+                    <div class="page-content">
+                        <p>Información sobre cannabis medicinal.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="medicamentos_medicamentos_de_sintesis_quimica_y_biologicos">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'medicamentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="page-header">
+                        <h1>Medicamentos de Síntesis Química y Biológicos</h1>
+                    </div>
+                    <div class="page-content">
+                        <p>Información sobre medicamentos de síntesis química y biológicos.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="medicamentos_desabastecimientos">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'medicamentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="page-header">
+                        <h1>Desabastecimientos</h1>
+                    </div>
+                    <div class="page-content">
+                        <p>Información sobre desabastecimientos de medicamentos.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="medicamentos_medicamentos_vitales_no_disponibles">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'medicamentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="page-header">
+                        <h1>Medicamentos Vitales No Disponibles</h1>
+                    </div>
+                    <div class="page-content">
+                        <p>Información sobre medicamentos vitales no disponibles.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="medicamentos_medicamentos_homeopaticos_fitoterapicos_suplementos">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'medicamentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="page-header">
+                        <h1>Medicamentos Homeopáticos, Fitoterapéuticos y Suplementos Dietarios</h1>
+                    </div>
+                    <div class="page-content">
+                        <p>Información sobre medicamentos homeopáticos, fitoterapéuticos y suplementos dietarios.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="medicamentos_sala_especializada_medicamentos_sintesis">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'medicamentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="page-header">
+                        <h1>Sala Especializada de Medicamentos de Síntesis Química y Biológica</h1>
+                    </div>
+                    <div class="page-content">
+                        <p>Información sobre la sala especializada de medicamentos de síntesis química y biológica.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="medicamentos_sala_especializada_fitoterapicos_homeopaticos_suplementos">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'medicamentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="content-card hero-card hero-medicamentos">
+                        <div class="text-center">
+                            <img src="/invima_website/static/src/img/icons/medicamentos_azul_grande.png" alt="Medicamentos" class="hero-icon" style="background: rgba(255,255,255,0.9); border-radius: 12px; padding: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.3);"/>
+                            <h1 style="color: white; margin-bottom: 1rem;">Sala Especializada de Medicamentos Fitoterapéuticos, Homeopáticos y Suplementos Dietarios</h1>
+                        </div>
+                    </div>
+                    <div class="page-content">
+                        <p>Información sobre la sala especializada de medicamentos fitoterapéuticos, homeopáticos y suplementos dietarios.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="medicamentos_articulacion_apoyo_tecnico_modelo_ivc_sanitario">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'medicamentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="content-card hero-card hero-medicamentos">
+                        <div class="text-center">
+                            <img src="/invima_website/static/src/img/icons/medicamentos_azul_grande.png" alt="Medicamentos" class="hero-icon" style="background: rgba(255,255,255,0.9); border-radius: 12px; padding: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.3);"/>
+                            <h1 style="color: white; margin-bottom: 1rem;">Articulación y Apoyo Técnico - Modelo IVC Sanitario</h1>
+                        </div>
+                    </div>
+                    <div class="page-content">
+                        <p>Información sobre articulación y apoyo técnico del modelo IVC sanitario.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="medicamentos_control_de_publicidad">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'medicamentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="content-card hero-card hero-medicamentos">
+                        <div class="text-center">
+                            <img src="/invima_website/static/src/img/icons/medicamentos_azul_grande.png" alt="Medicamentos" class="hero-icon" style="background: rgba(255,255,255,0.9); border-radius: 12px; padding: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.3);"/>
+                            <h1 style="color: white; margin-bottom: 1rem;">Control de Publicidad</h1>
+                        </div>
+                    </div>
+                    <div class="page-content">
+                        <p>Información sobre control de publicidad de medicamentos.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="medicamentos_canales_comunicacion_medicamentos">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'medicamentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="content-card hero-card hero-medicamentos">
+                        <div class="text-center">
+                            <img src="/invima_website/static/src/img/icons/medicamentos_azul_grande.png" alt="Medicamentos" class="hero-icon" style="background: rgba(255,255,255,0.9); border-radius: 12px; padding: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.3);"/>
+                            <h1 style="color: white; margin-bottom: 1rem;">Canales de Comunicación de la Dirección de Medicamentos y Productos Biológicos</h1>
+                        </div>
+                    </div>
+                    <div class="page-content">
+                        <p>Información sobre canales de comunicación de la dirección de medicamentos y productos biológicos.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="medicamentos_normatividad_medicamentos">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'medicamentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="content-card hero-card hero-medicamentos">
+                        <div class="text-center">
+                            <img src="/invima_website/static/src/img/icons/medicamentos_azul_grande.png" alt="Medicamentos" class="hero-icon" style="background: rgba(255,255,255,0.9); border-radius: 12px; padding: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.3);"/>
+                            <h1 style="color: white; margin-bottom: 1rem;">Normatividad Aplicable a Medicamentos y Productos Biológicos</h1>
+                        </div>
+                    </div>
+                    <div class="page-content">
+                        <p>Información sobre la normatividad aplicable a medicamentos y productos biológicos.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="medicamentos_preguntas_frecuentes_medicamentos">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'medicamentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="content-card hero-card hero-medicamentos">
+                        <div class="text-center">
+                            <img src="/invima_website/static/src/img/icons/medicamentos_azul_grande.png" alt="Medicamentos" class="hero-icon" style="background: rgba(255,255,255,0.9); border-radius: 12px; padding: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.3);"/>
+                            <h1 style="color: white; margin-bottom: 1rem;">Preguntas Frecuentes sobre Medicamentos</h1>
+                        </div>
+                    </div>
+                    <div class="page-content">
+                        <p>Preguntas frecuentes sobre medicamentos y productos biológicos.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+</odoo>

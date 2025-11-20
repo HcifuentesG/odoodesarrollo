@@ -1,0 +1,26 @@
+<odoo>
+
+    <template id="cosmeticos_normatividad_cosmeticos">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'cosmeticos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="content-card hero-card hero-cosmeticos">
+                        <div class="text-center">
+                            <img src="/invima_website/static/src/img/icons/cosmeticos_color.png" alt="Cosméticos" class="hero-icon" style="background: rgba(255,255,255,0.9); border-radius: 12px; padding: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.3);"/>
+                            <h1 style="color: white; margin-bottom: 1rem;">Normatividad de Cosméticos</h1>
+                            <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem; max-width: 800px; margin: 0 auto;">Marco legal aplicable a productos cosméticos, de aseo, higiene doméstica y plaguicidas</p>
+                        </div>
+                    </div>
+                    <div class="page-content">
+                        <p>Información sobre el marco regulatorio aplicable a cosméticos, productos de aseo y plaguicidas en Colombia.</p>
+                        <p>Normas técnicas, decretos y resoluciones que regulan el sector de productos cosméticos.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+</odoo>

@@ -1,0 +1,383 @@
+<odoo>
+    <!-- Main Pages -->
+
+
+
+
+    <!-- Subpages for Alimentos -->
+    <template id="alimentos_carne">
+        <t t-call="website.layout">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-3">
+                        <nav class="nav flex-column">
+                            <a class="nav-link" href="/alimentos-y-bebidas/carne">
+                                <i class="fa fa-drumstick-bite"/> Carne
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/bebidas-alcoholicas">
+                                <i class="fa fa-beer"/> Bebidas alcohólicas
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/pesca-y-acuicultura">
+                                <i class="fa fa-fish"/> Pesca y acuicultura
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/otros-alimentos-y-bebidas">
+                                <i class="fa fa-utensils"/> Otros alimentos y bebidas
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/sala-especializada">
+                                <i class="fa fa-gavel"/> Sala especializada
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/plan-nacional-de-ivc">
+                                <i class="fa fa-clipboard-list"/> Plan nacional de IVC
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/entidades-territoriales">
+                                <i class="fa fa-map-marked-alt"/> Entidades territoriales
+                            </a>
+                        </nav>
+                    </div>
+                    <div class="col-md-9">
+                        <h1>Carne</h1>
+                        <p>Información sobre carne.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="alimentos_bebidas_alcoholicas">
+        <t t-call="website.layout">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-3">
+                        <nav class="nav flex-column">
+                            <a class="nav-link" href="/alimentos-y-bebidas/carne">
+                                <i class="fa fa-drumstick-bite"/> Carne
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/bebidas-alcoholicas">
+                                <i class="fa fa-beer"/> Bebidas alcohólicas
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/pesca-y-acuicultura">
+                                <i class="fa fa-fish"/> Pesca y acuicultura
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/otros-alimentos-y-bebidas">
+                                <i class="fa fa-utensils"/> Otros alimentos y bebidas
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/sala-especializada">
+                                <i class="fa fa-gavel"/> Sala especializada
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/plan-nacional-de-ivc">
+                                <i class="fa fa-clipboard-list"/> Plan nacional de IVC
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/entidades-territoriales">
+                                <i class="fa fa-map-marked-alt"/> Entidades territoriales
+                            </a>
+                        </nav>
+                    </div>
+                    <div class="col-md-9">
+                        <h1>Bebidas Alcohólicas</h1>
+                        <p>Información sobre bebidas alcohólicas.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="alimentos_pesca_y_acuicultura">
+        <t t-call="website.layout">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-3">
+                        <nav class="nav flex-column">
+                            <a class="nav-link" href="/alimentos-y-bebidas/carne">
+                                <i class="fa fa-drumstick-bite"/> Carne
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/bebidas-alcoholicas">
+                                <i class="fa fa-beer"/> Bebidas alcohólicas
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/pesca-y-acuicultura">
+                                <i class="fa fa-fish"/> Pesca y acuicultura
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/otros-alimentos-y-bebidas">
+                                <i class="fa fa-utensils"/> Otros alimentos y bebidas
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/sala-especializada">
+                                <i class="fa fa-gavel"/> Sala especializada
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/plan-nacional-de-ivc">
+                                <i class="fa fa-clipboard-list"/> Plan nacional de IVC
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/entidades-territoriales">
+                                <i class="fa fa-map-marked-alt"/> Entidades territoriales
+                            </a>
+                        </nav>
+                    </div>
+                    <div class="col-md-9">
+                        <h1>Pesca y Acuicultura</h1>
+                        <p>Información sobre pesca y acuicultura.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="alimentos_otros_alimentos_y_bebidas">
+        <t t-call="website.layout">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="directions-nav-container">
+                            <a class="directions-nav-item" href="/alimentos-y-bebidas/carne">
+                                <i class="fa fa-drumstick-bite"/>
+                                <span>Carne</span>
+                            </a>
+                            <a class="directions-nav-item" href="/alimentos-y-bebidas/bebidas-alcoholicas">
+                                <i class="fa fa-beer"/>
+                                <span>Bebidas alcohólicas</span>
+                            </a>
+                            <a class="directions-nav-item" href="/alimentos-y-bebidas/pesca-y-acuicultura">
+                                <i class="fa fa-fish"/>
+                                <span>Pesca y acuicultura</span>
+                            </a>
+                            <a class="directions-nav-item" href="/alimentos-y-bebidas/otros-alimentos-y-bebidas">
+                                <i class="fa fa-utensils"/>
+                                <span>Otros alimentos y bebidas</span>
+                            </a>
+                            <a class="directions-nav-item" href="/alimentos-y-bebidas/sala-especializada">
+                                <i class="fa fa-gavel"/>
+                                <span>Sala especializada</span>
+                            </a>
+                            <a class="directions-nav-item" href="/alimentos-y-bebidas/plan-nacional-de-ivc">
+                                <i class="fa fa-clipboard-list"/>
+                                <span>Plan nacional de IVC</span>
+                            </a>
+                            <a class="directions-nav-item" href="/alimentos-y-bebidas/entidades-territoriales">
+                                <i class="fa fa-map-marked-alt"/>
+                                <span>Entidades territoriales</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-9">
+                        <h1>Otros Alimentos y Bebidas</h1>
+                        <p>Información sobre otros alimentos y bebidas.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="alimentos_sala_especializada">
+        <t t-call="website.layout">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-3">
+                        <nav class="nav flex-column">
+                            <a class="nav-link" href="/alimentos-y-bebidas/carne">
+                                <i class="fa fa-drumstick-bite"/> Carne
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/bebidas-alcoholicas">
+                                <i class="fa fa-beer"/> Bebidas alcohólicas
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/pesca-y-acuicultura">
+                                <i class="fa fa-fish"/> Pesca y acuicultura
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/otros-alimentos-y-bebidas">
+                                <i class="fa fa-utensils"/> Otros alimentos y bebidas
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/sala-especializada">
+                                <i class="fa fa-gavel"/> Sala especializada
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/plan-nacional-de-ivc">
+                                <i class="fa fa-clipboard-list"/> Plan nacional de IVC
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/entidades-territoriales">
+                                <i class="fa fa-map-marked-alt"/> Entidades territoriales
+                            </a>
+                        </nav>
+                    </div>
+                    <div class="col-md-9">
+                        <h1>Sala Especializada</h1>
+                        <p>Información sobre sala especializada.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="alimentos_plan_nacional_de_ivc">
+        <t t-call="website.layout">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-3">
+                        <nav class="nav flex-column">
+                            <a class="nav-link" href="/alimentos-y-bebidas/carne">
+                                <i class="fa fa-drumstick-bite"/> Carne
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/bebidas-alcoholicas">
+                                <i class="fa fa-beer"/> Bebidas alcohólicas
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/pesca-y-acuicultura">
+                                <i class="fa fa-fish"/> Pesca y acuicultura
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/otros-alimentos-y-bebidas">
+                                <i class="fa fa-utensils"/> Otros alimentos y bebidas
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/sala-especializada">
+                                <i class="fa fa-gavel"/> Sala especializada
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/plan-nacional-de-ivc">
+                                <i class="fa fa-clipboard-list"/> Plan nacional de IVC
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/entidades-territoriales">
+                                <i class="fa fa-map-marked-alt"/> Entidades territoriales
+                            </a>
+                        </nav>
+                    </div>
+                    <div class="col-md-9">
+                        <h1>Plan Nacional de IVC</h1>
+                        <p>Información sobre plan nacional de IVC.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="alimentos_entidades_territoriales">
+        <t t-call="website.layout">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-3">
+                        <nav class="nav flex-column">
+                            <a class="nav-link" href="/alimentos-y-bebidas/carne">
+                                <i class="fa fa-drumstick-bite"/> Carne
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/bebidas-alcoholicas">
+                                <i class="fa fa-beer"/> Bebidas alcohólicas
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/pesca-y-acuicultura">
+                                <i class="fa fa-fish"/> Pesca y acuicultura
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/otros-alimentos-y-bebidas">
+                                <i class="fa fa-utensils"/> Otros alimentos y bebidas
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/sala-especializada">
+                                <i class="fa fa-gavel"/> Sala especializada
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/plan-nacional-de-ivc">
+                                <i class="fa fa-clipboard-list"/> Plan nacional de IVC
+                            </a>
+                            <a class="nav-link" href="/alimentos-y-bebidas/entidades-territoriales">
+                                <i class="fa fa-map-marked-alt"/> Entidades territoriales
+                            </a>
+                        </nav>
+                    </div>
+                    <div class="col-md-9">
+                        <h1>Entidades Territoriales</h1>
+                        <p>Información sobre entidades territoriales.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <!-- Medicamentos subpages -->
+    <template id="medicamentos_desabastecimientos">
+        <t t-call="website.layout">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-3">
+                        <nav class="nav flex-column">
+                            <a class="nav-link" href="/medicamentos-productos-biologicos/medicamentos-de-sintesis-quimica-y-biologicos">
+                                <i class="fa fa-pills"/> Medicamentos de síntesis química y biológicos
+                            </a>
+                            <a class="nav-link" href="/medicamentos-productos-biologicos/sala-especializada-medicamentos-sintesis">
+                                <i class="fa fa-gavel"/> Sala especializada de medicamentos de síntesis química y biológica
+                            </a>
+                            <a class="nav-link" href="/medicamentos-productos-biologicos/bioequivalencia">
+                                <i class="fa fa-balance-scale"/> Bioequivalencia
+                            </a>
+                            <a class="nav-link" href="/medicamentos-productos-biologicos/desabastecimientos">
+                                <i class="fa fa-exclamation-triangle"/> Desabastecimientos
+                            </a>
+                            <a class="nav-link" href="/medicamentos-productos-biologicos/medicamentos-vitales-no-disponibles">
+                                <i class="fa fa-times-circle"/> Medicamentos vitales no disponibles
+                            </a>
+                            <a class="nav-link" href="/medicamentos-productos-biologicos/medicamentos-homeopaticos-fitoterapicos-suplementos">
+                                <i class="fa fa-leaf"/> Medicamentos homeopáticos, fitoterapéuticos y suplementos dietarios
+                            </a>
+                            <a class="nav-link" href="/medicamentos-productos-biologicos/sala-especializada-fitoterapicos-homeopaticos-suplementos">
+                                <i class="fa fa-gavel"/> Sala especializada de medicamentos fitoterapéuticos, homeopáticos y suplementos dietarios
+                            </a>
+                            <a class="nav-link" href="/medicamentos-productos-biologicos/cannabis-medicinal">
+                                <i class="fa fa-cannabis"/> Cannabis medicinal
+                            </a>
+                            <a class="nav-link" href="/medicamentos-productos-biologicos/articulacion-apoyo-tecnico-modelo-ivc-sanitario">
+                                <i class="fa fa-handshake"/> Articulación y Apoyo Técnico - Modelo IVC sanitario
+                            </a>
+                            <a class="nav-link" href="/medicamentos-productos-biologicos/control-de-publicidad">
+                                <i class="fa fa-ad"/> Control de publicidad
+                            </a>
+                            <a class="nav-link" href="/medicamentos-productos-biologicos/canales-comunicacion-medicamentos">
+                                <i class="fa fa-bullhorn"/> Canales de comunicación de la dirección de medicamentos y productos biológicos
+                            </a>
+                            <a class="nav-link" href="/medicamentos-productos-biologicos/normatividad-medicamentos">
+                                <i class="fa fa-file-alt"/> Normatividad aplicable a Medicamentos y Productos Biológicos
+                            </a>
+                            <a class="nav-link" href="/medicamentos-productos-biologicos/preguntas-frecuentes-medicamentos">
+                                <i class="fa fa-question-circle"/> Preguntas frecuentes
+                            </a>
+                        </nav>
+                    </div>
+                    <div class="col-md-9">
+                        <h1>Desabastecimientos</h1>
+                        <p>Información sobre desabastecimientos de medicamentos.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+
+    <!-- Dispositivos subpages -->
+    <template id="dispositivos_dispositivos_medicos_equipos_biomedicos">
+        <t t-call="website.layout">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-3">
+                        <nav class="nav flex-column">
+                            <a class="nav-link" href="/dispositivos-medicos/dispositivos-medicos-equipos-biomedicos">
+                                <i class="fa fa-stethoscope"/> Dispositivos médicos y equipos biomédicos
+                            </a>
+                            <a class="nav-link" href="/dispositivos-medicos/reactivos-diagnostico-in-vitro">
+                                <i class="fa fa-vial"/> Reactivos de diagnóstico In Vitro y reactivos In Vitro
+                            </a>
+                            <a class="nav-link" href="/dispositivos-medicos/componentes-anatomicos">
+                                <i class="fa fa-heart"/> Componentes anatómicos
+                            </a>
+                            <a class="nav-link" href="/dispositivos-medicos/sala-especializada-dispositivos-reactivos">
+                                <i class="fa fa-gavel"/> Sala especializada de dispositivos médicos y reactivos de diagnóstico In Vitro
+                            </a>
+                            <a class="nav-link" href="/dispositivos-medicos/dispositivos-medicos-vitales-no-disponibles">
+                                <i class="fa fa-times-circle"/> Dispositivos médicos vitales no disponibles
+                            </a>
+                            <a class="nav-link" href="/dispositivos-medicos/base-datos-ddmyot">
+                                <i class="fa fa-database"/> Base de datos DDMYOT
+                            </a>
+                            <a class="nav-link" href="/dispositivos-medicos/estandar-semantico-codificacion-dispositivos">
+                                <i class="fa fa-code"/> Estándar semántico y codificación de dispositivos médicos y reactivos de diagnóstico In Vitro
+                            </a>
+                            <a class="nav-link" href="/dispositivos-medicos/investigacion-clinica">
+                                <i class="fa fa-microscope"/> Investigación Clínica
+                            </a>
+                            <a class="nav-link" href="/dispositivos-medicos/preguntas-frecuentes-dispositivos">
+                                <i class="fa fa-question-circle"/> Preguntas frecuentes
+                            </a>
+                        </nav>
+                    </div>
+                    <div class="col-md-9">
+                        <h1>Dispositivos Médicos y Equipos Biomédicos</h1>
+                        <p>Información sobre dispositivos médicos y equipos biomédicos.</p>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+</odoo>

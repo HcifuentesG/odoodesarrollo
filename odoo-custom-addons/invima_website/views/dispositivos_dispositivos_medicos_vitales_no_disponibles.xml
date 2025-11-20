@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="dispositivos_dispositivos_medicos_vitales_no_disponibles">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'dispositivos'"/>
+                <t t-set="subpage" t-value="'dispositivos-medicos-vitales-no-disponibles'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="content-card hero-card hero-dispositivos">
+                        <div class="text-center">
+                            <img src="/invima_website/static/src/img/icons/dispositivos_color.png" alt="Dispositivos" class="hero-icon" style="background: rgba(255,255,255,0.9); border-radius: 12px; padding: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.3);"/>
+                            <h1 style="color: white; margin-bottom: 1rem;">Dispositivos médicos vitales no disponibles</h1>
+                        </div>
+                    </div>
+                    <div class="page-content">
+                        <div class="oe_structure">
+                        
+
+                        <section class="s_text_block pt40 pb40" data-snippet="s_text_block">
+                            <div class="container s_allow_columns">
+                                <p>Excepcionalmente el INVIMA podrá autorizar la importación de dispositivos médicos sin haber obtenido el respectivo registro sanitario, este es el caso de la <strong>autorización de un Dispositivo Médico Vital No Disponible</strong>, conforme a lo establecido en el <strong>Decreto 4725 de 2005</strong>.</p>
+                            </div>
+                        </section>
+
+                                            <!-- Accordions Section -->
+                                            <section class="s_faq_collapse pt32 pb32" data-snippet="s_faq_collapse">
+                                                <div class="container">
+                                                    <div id="accordion-global" class="accordion" role="tablist">
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-1" role="tab" aria-controls="accordion-global-item-1" data-bs-toggle="collapse" aria-expanded="true" class="card-header o_default_snippet_text">¿Qué es un Dispositivo Médico Vital No Disponible?</a>
+                                                            <div id="accordion-global-item-1" class="collapse show" data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><p>Se trata de dispositivos <strong>indispensables e irremplazables</strong> para preservar la vida o aliviar el sufrimiento de un paciente o grupo de pacientes, que <strong>no se encuentran disponibles en el país</strong> o cuyas cantidades son insuficientes debido a su baja rentabilidad comercial.</p></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-2" role="tab" aria-controls="accordion-global-item-2" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">¿Cómo solicitar esta autorización?</a>
+                                                            <div id="accordion-global-item-2" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><p>Si requiere importar un dispositivo bajo esta figura, puede gestionar la autorización a través de la plataforma <strong>VUCE</strong>, cumpliendo con los requisitos establecidos por el <strong>Grupo de Autorizaciones y Licencias para Importación y Exportación</strong>, así como lo dispuesto en el artículo 48 del Decreto 4725 de 2005.<br/>Para facilitar el proceso, le recomendamos consultar la siguiente guía:</p><p><a href="https://www.invima.gov.co/sites/default/files/Tramites-y-servicios/VUCE/Autorizacion-comercializacion/guias/GU%C3%8DA%20DILIGENCIAMIENTO%20VISTO%20BUENO%20VUCE%20-%20INVIMA_2024%20VERSI%C3%93N%206.pdf">Guía de Diligenciamiento de Visto Bueno para Importación y Exportación -INVIMA </a></p><p><strong>Información clave</strong></p><ul><li>Revise especialmente el <strong>numeral 2.6.1</strong> de la guía, donde se detallan los pasos específicos para este tipo de solicitud.</li><li>Conforme al artículo 48 del Decreto 4725 de 2005 la solicitud debe estar acompañada de un certificado que demuestre la venta libre del dispositivo médico expedido por la autoridad competente del país de origen, la prueba de la constitución, existencia y representación del peticionario y el certificado de calidad del producto. <br/> </li></ul></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </section>
+
+                                            <section class="s_text_image pt32 pb32" data-snippet="s_text_image">
+                                                <div class="container">
+                                                    <div class="row align-items-center">
+                                                        <div class="col-lg-6 pt16 pb16">
+                                                            <img src="https://www.invima.gov.co/sites/default/files/2024-08/alimentos_color.png" class="img img-fluid mx-auto" alt="Alimentos y bebidas"/>
+                                                        </div>
+                                                        <div class="col-lg-6 pt16 pb16">
+                                                            <h2>Contenido relacionado</h2>
+                                                            <p>Edite este texto para contextualizar la imagen o agregar detalles relevantes.</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </section>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+</odoo>

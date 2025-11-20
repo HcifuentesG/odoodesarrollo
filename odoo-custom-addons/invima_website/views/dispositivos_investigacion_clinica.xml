@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="dispositivos_investigacion_clinica">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'dispositivos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="content-card hero-card hero-dispositivos">
+                        <div class="text-center">
+                            <img src="/invima_website/static/src/img/icons/dispositivos_color.png" alt="Dispositivos" class="hero-icon" style="background: rgba(255,255,255,0.9); border-radius: 12px; padding: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.3);"/>
+                            <h1 style="color: white; margin-bottom: 1rem;">Investigación Clínica</h1>
+                        </div>
+                    </div>
+                    <div class="page-content">
+                        <div class="oe_structure">
+                        
+
+                        <section class="s_text_block pt40 pb40" data-snippet="s_text_block">
+                            <div class="container s_allow_columns">
+                                <p>El <strong>Grupo de Investigación Clínica y Apoyo a Sala Especializada DMRDIV – GICASE</strong>, fue creado en el Invima mediante la <strong>RESOLUCIÓN No. 2022035262 del 20 de septiembre de 2022</strong> <em>"Por medio de la cual se reorganizan los Grupos Internos de Trabajo creados en la estructura del Instituto Nacional de Vigilancia de Medicamentos y Alimentos - lnvima, se establecen funciones, se hacen derogatorias y se dictan otras disposiciones</em>".</p>
+                            </div>
+                        </section>
+
+                                            <!-- Accordions Section -->
+                                            <section class="s_faq_collapse pt32 pb32" data-snippet="s_faq_collapse">
+                                                <div class="container">
+                                                    <div id="accordion-global" class="accordion" role="tablist">
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-1" role="tab" aria-controls="accordion-global-item-1" data-bs-toggle="collapse" aria-expanded="true" class="card-header o_default_snippet_text">Documentos de interés</a>
+                                                            <div id="accordion-global-item-1" class="collapse show" data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><ul><li><a href="/invima_website/static/attachments/dispositivos_investigacion_clinica/abc_investigacion_cl_C3_ADnica_dmrdiv.pdf" target="_blank">ABC investigación clínica con DMRDIV</a></li><li><a href="/invima_website/static/attachments/dispositivos_investigacion_clinica/arbol_problemas_investigaci_C3_B3n_cl_C3_ADnica_dmrdiv_2023.pdf">Arbol problemas investigación clínica DMRDIV 2023</a></li></ul></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-2" role="tab" aria-controls="accordion-global-item-2" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">Bases de datos</a>
+                                                            <div id="accordion-global-item-2" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><ul><li><a href="/invima_website/static/attachments/dispositivos_investigacion_clinica/registro_autorizaci_C3_B3n_importaciones_por_la_sedmrdiv_para_estudios_cl_C3_ADnicos_observacionales_2018_a_octubre_2025.pdf">Registro autorización importaciones por la SEDMRDIV para estudios clínicos observacionales 2018 a octubre 2025</a></li><li><a href="/invima_website/static/attachments/dispositivos_investigacion_clinica/registro_de_estado_de_comit_C3_A9s_de__C3_A9tica_y_centros_de_investigaci_C3_B3n_con_visita_de_ivc_a_noviembre_2025.pdf">Registro de estado de comités de ética y centros de investigación con visita de IVC a noviembre 2025</a></li><li><a href="/invima_website/static/attachments/dispositivos_investigacion_clinica/registro_de_estudios_cl_C3_ADnicos_con_dispositivos_m_C3_A9dicos_aprobados_por_el_invima_desde_2021_a_octubre_2025.pdf">Registro de estudios clínicos con dispositivos médicos aprobados por el Invima desde 2021 a octubre 2025</a></li><li><a href="/invima_website/static/attachments/dispositivos_investigacion_clinica/registro_de_estudios_cl_C3_ADnicos_con_dispositivos_m_C3_A9dicos_no_aprobados_por_el_invima_2021_a_octubre_de_2025.pdf">Registro de estudios clínicos con dispositivos médicos no aprobados por el Invima 2021 a octubre de 2025</a></li></ul></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-3" role="tab" aria-controls="accordion-global-item-3" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">Formatos de interés - SEDMRDIV</a>
+                                                            <div id="accordion-global-item-3" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><p>Señores Usuarios un saludo cordial. </p><p>El Grupo de Investigación Clínica y Apoyo a Sala Especializada - <strong>GICASE</strong> informa que los siguientes documentos se encuentran vigentes, para la presentación, seguimiento y notificaciones de estudios clínicos con dispositivos médicos:</p><ul><li><a href="/invima_website/static/attachments/dispositivos_investigacion_clinica/ASS-RSA-FM85.doc" target="_blank">ASS-RSA-FM085</a> - Lista de chequeo requisitos para la solicitud del concepto técnico para la aprobación de protocolos de investigación con dispositivos médicos prototipo y documentos asociados</li><li><a href="/invima_website/static/attachments/dispositivos_investigacion_clinica/ASS-RSA-FM172.doc" target="_blank">ASS-RSA-FM172</a> - Formato solicitud de emisión de concepto de dispositivos médicos y reactivos de diagnóstico in vitro – sala especializada de dispositivos médicos y reactivos de diagnóstico in vitro</li><li><a href="/invima_website/static/attachments/dispositivos_investigacion_clinica/ASS-RSA-FM171.doc" target="_blank">ASS-RSA-FM171</a> - Formato para notificación al invima de eventos adversos serios presentados en estudios clínicos con dispositivos médicos</li><li><a href="/invima_website/static/attachments/dispositivos_investigacion_clinica/ASS-RSA-FM170_20FORMATO_20PARA_20INFORMES_20PERI_C3_93DICOS_20DE_20ESTUDIOS_20CL_C3_8DNICOS.pdf" target="_blank">ASS-RSA-FM170</a> - Formato para informes periódicos de estudios clínicos  dirección de dispositivos médicos y otras tecnologías</li><li><a href="/invima_website/static/attachments/dispositivos_investigacion_clinica/ASS-RSA-FM169.doc" target="_blank">ASS-RSA-FM169</a> - Formato para evaluación inicial del estudio clínico con dispositivos médicos y otras tecnologías para ser diligenciada por el comité de ética en investigación (CEI)</li><li><a href="/invima_website/static/attachments/dispositivos_investigacion_clinica/ASS-RSA-FM082.doc" target="_blank">ASS-RSA-FM082</a> - Formulario único de verificación de requisitos técnicosreactivos de diagnostico in vitro categoría III concepto técnico especializado de la sala especializada de dispositivos médicos y reactivos de diagnóstico in vitro</li><li><a href="/invima_website/static/attachments/dispositivos_investigacion_clinica/ASS-RSA-FM083.doc" target="_blank">ASS-RSA-FM083</a> - Formato de presentación para la evaluación de protocolos de investigación clínica con reactivos de diagnóstico IN VITRO</li><li><a href="/invima_website/static/attachments/dispositivos_investigacion_clinica/ASS-RSA-FM106.doc" target="_blank">ASS-RSA-FM106</a> - Formulario de ingreso al país reactivos huérfanos</li><li><a href="/invima_website/static/attachments/dispositivos_investigacion_clinica/ASS-RSA-FM109.doc" target="_blank">ASS-RSA-FM109</a> - Formato de salida de muestras biológicas para la realización de estudios analíticos y/o clínicos en la fabricación de reactivos de diagnóstico in vitro que sean utilizados en Colombia para enfermedades de interés en Salud Pública</li><li><a href="/invima_website/static/attachments/dispositivos_investigacion_clinica/herramienta_de_inspeccion_ci_y_cei_investigacion_clinica_dm.pdf">HERRAMIENTA DE INSPECCION CI Y CEI_INVESTIGACION CLINICA DM</a></li></ul><p> </p><h4>Documentos de interés</h4><p> </p></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </section>
+
+                                            <section class="s_text_image pt32 pb32" data-snippet="s_text_image">
+                                                <div class="container">
+                                                    <div class="row align-items-center">
+                                                        <div class="col-lg-6 pt16 pb16">
+                                                            <img src="https://www.invima.gov.co/sites/default/files/2024-08/alimentos_color.png" class="img img-fluid mx-auto" alt="Alimentos y bebidas"/>
+                                                        </div>
+                                                        <div class="col-lg-6 pt16 pb16">
+                                                            <h2>Contenido relacionado</h2>
+                                                            <p>Edite este texto para contextualizar la imagen o agregar detalles relevantes.</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </section>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+</odoo>

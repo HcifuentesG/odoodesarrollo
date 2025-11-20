@@ -1,0 +1,150 @@
+<odoo>
+    <!-- Navigation Components -->
+
+    <!-- Main Categories Navigation Component -->
+    <template id="invima_sidebar_main_categories">
+        <div class="sidebar-section">
+            <h2 class="section-title">
+                <i class="fa fa-eye"/> Productos Vigilados
+            </h2>
+
+            <ul class="categories-list">
+                <li class="category-item category-alimentos">
+                    <a href="/productos-vigilados/alimentos" class="category-link">
+                        <img src="/invima_website/static/src/img/icons/alimentos_color.png" alt="Alimentos" class="category-icon"/>
+                        <span class="category-text">Alimentos y<br/>bebidas</span>
+                    </a>
+                </li>
+
+                <li class="category-item category-medicamentos">
+                    <a href="/productos-vigilados/medicamentos-y-productos-biologicos" class="category-link">
+                        <img src="/invima_website/static/src/img/icons/medicamentos_azul_grande.png" alt="Medicamentos" class="category-icon"/>
+                        <span class="category-text">Medicamentos y<br/>Productos Biológicos</span>
+                    </a>
+                </li>
+
+                <li class="category-item category-cosmeticos">
+                    <a href="/cosmeticos-aseo-plaguicidas" class="category-link">
+                        <img src="/invima_website/static/src/img/icons/cosmeticos_color.png" alt="Cosméticos" class="category-icon"/>
+                        <span class="category-text">Cosméticos, Aseo y<br/>Plaguicidas</span>
+                    </a>
+                </li>
+
+                <li class="category-item category-dispositivos">
+                    <a href="/productos-vigilados/dispositivos-medicos" class="category-link">
+                        <img src="/invima_website/static/src/img/icons/dispositivos_color.png" alt="Dispositivos" class="category-icon"/>
+                        <span class="category-text">Dispositivos<br/>Médicos</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </template>
+
+    <!-- Alimentos Submenu Component -->
+    <template id="invima_sidebar_alimentos_submenu">
+        <div class="sidebar-section">
+            <h3 class="section-title" style="color: var(--color-alimentos); border-color: var(--color-alimentos);">
+                <i class="fa fa-utensils" style="color: var(--color-alimentos);"/> Alimentos y Bebidas
+            </h3>
+
+            <ul class="submenu-list">
+                <li><a href="/productos-vigilados/alimentos">General</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'carne' else '' }}" href="/productos-vigilados/alimentos/carne">Carne</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'bebidas-alcoholicas' else '' }}" href="/productos-vigilados/alimentos/bebidas-alcoholicas">Bebidas alcohólicas</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'pesca-y-acuicultura' else '' }}" href="/productos-vigilados/alimentos/pesca-y-acuicultura">Pesca y acuicultura</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'otros-alimentos-y-bebidas' else '' }}" href="/productos-vigilados/alimentos/otros-alimentos-y-bebidas">Otros alimentos</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'sala-especializada' else '' }}" href="/productos-vigilados/alimentos/sala-especializada">Sala especializada</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'plan-nacional-de-ivc' else '' }}" href="/productos-vigilados/alimentos/plan-nacional-de-ivc">Plan nacional IVC</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'entidades-territoriales' else '' }}" href="/productos-vigilados/alimentos/entidades-territoriales">Entidades territoriales</a></li>
+            </ul>
+        </div>
+    </template>
+
+    <!-- Medicamentos Submenu Component -->
+    <template id="invima_sidebar_medicamentos_submenu">
+        <div class="sidebar-section">
+            <h3 class="section-title" style="color: var(--color-medicamentos); border-color: var(--color-medicamentos);">
+                <i class="fa fa-pills" style="color: var(--color-medicamentos);"/> Medicamentos y Productos Biológicos
+            </h3>
+
+            <ul class="submenu-list">
+                <li><a href="/productos-vigilados/medicamentos-y-productos-biologicos">General</a></li>
+                <li><a href="/productos-vigilados/medicamentos-y-productos-biologicos/medicamentos-de-sintesis-quimica-y-biologicos">Medicamentos de Síntesis Química y Biológicos</a></li>
+                <li><a href="/productos-vigilados/medicamentos-y-productos-biologicos/sala-especializada-medicamentos-sintesis">Sala Especializada de Medicamentos de Síntesis</a></li>
+                <li><a href="/productos-vigilados/medicamentos-y-productos-biologicos/bioequivalencia">Bioequivalencia</a></li>
+                <li><a href="/productos-vigilados/medicamentos-y-productos-biologicos/desabastecimientos">Desabastecimientos</a></li>
+                <li><a href="/productos-vigilados/medicamentos-y-productos-biologicos/medicamentos-vitales-no-disponibles">Medicamentos Vitales No Disponibles</a></li>
+                <li><a href="/productos-vigilados/medicamentos-y-productos-biologicos/medicamentos-homeopaticos-fitoterapicos-suplementos">Medicamentos Homeopáticos, Fitoterapéuticos y Suplementos Dietarios</a></li>
+                <li><a href="/productos-vigilados/medicamentos-y-productos-biologicos/sala-especializada-fitoterapicos-homeopaticos-suplementos">Sala Especializada de Fitoterapéuticos, Homeopáticos y Suplementos</a></li>
+                <li><a href="/productos-vigilados/medicamentos-y-productos-biologicos/cannabis-medicinal">Cannabis medicinal</a></li>
+                <li><a href="/productos-vigilados/medicamentos-y-productos-biologicos/articulacion-apoyo-tecnico-modelo-ivc-sanitario">Articulación y Apoyo Técnico – Modelo IVC Sanitario</a></li>
+                <li><a href="/productos-vigilados/medicamentos-y-productos-biologicos/control-de-publicidad">Control de Publicidad</a></li>
+                <li><a href="/productos-vigilados/medicamentos-y-productos-biologicos/canales-comunicacion-medicamentos">Canales de Comunicación de Medicamentos</a></li>
+                <li><a href="/productos-vigilados/medicamentos-y-productos-biologicos/normatividad-medicamentos">Normatividad Aplicable a Medicamentos y Productos Biológicos</a></li>
+                <li><a href="/productos-vigilados/medicamentos-y-productos-biologicos/preguntas-frecuentes-medicamentos">Preguntas Frecuentes sobre Medicamentos</a></li>
+            </ul>
+        </div>
+    </template>
+
+    <!-- Cosméticos Submenu Component -->
+    <template id="invima_sidebar_cosmeticos_submenu">
+        <div class="sidebar-section">
+            <h3 class="section-title" style="color: var(--color-cosmeticos); border-color: var(--color-cosmeticos);">
+                <i class="fa fa-spa" style="color: var(--color-cosmeticos);"/> Cosméticos, Aseo y Plaguicidas
+            </h3>
+
+            <ul class="submenu-list">
+                <li><a href="/cosmeticos-aseo-plaguicidas">General</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'cosmeticos' else '' }}" href="/cosmeticos-aseo-plaguicidas/cosmeticos">Cosméticos</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'plaguicidas' else '' }}" href="/cosmeticos-aseo-plaguicidas/plaguicidas">Plaguicidas de uso doméstico y de uso en salud pública</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'higiene' else '' }}" href="/cosmeticos-aseo-plaguicidas/higiene">Higiene doméstica y absorbentes de higiene personal</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'acidos' else '' }}" href="/cosmeticos-aseo-plaguicidas/registro-acidos">Registro y Control de Venta de Ácidos</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'faq' else '' }}" href="/cosmeticos-aseo-plaguicidas/preguntas-frecuentes">Preguntas Frecuentes</a></li>
+            </ul>
+        </div>
+    </template>
+
+    <!-- Dispositivos Submenu Component -->
+    <template id="invima_sidebar_dispositivos_submenu">
+        <div class="sidebar-section">
+            <h3 class="section-title" style="color: var(--color-dispositivos); border-color: var(--color-dispositivos);">
+                <i class="fa fa-stethoscope" style="color: var(--color-dispositivos);"/> Dispositivos Médicos
+            </h3>
+
+            <ul class="submenu-list">
+                <li><a t-attf-class="{{ 'active' if subpage == 'general' else '' }}" href="/productos-vigilados/dispositivos-medicos">General</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'dispositivos-medicos-equipos-biomedicos' else '' }}" href="/productos-vigilados/dispositivos-medicos/dispositivos-medicos-equipos-biomedicos">Dispositivos Médicos y Equipos Biomédicos</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'reactivos-diagnostico-in-vitro' else '' }}" href="/productos-vigilados/dispositivos-medicos/reactivos-diagnostico-in-vitro">Reactivos de Diagnóstico In Vitro</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'componentes-anatomicos' else '' }}" href="/productos-vigilados/dispositivos-medicos/componentes-anatomicos">Componentes Anatómicos</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'sala-especializada-dispositivos-reactivos' else '' }}" href="/productos-vigilados/dispositivos-medicos/sala-especializada-dispositivos-reactivos">Sala Especializada de Dispositivos y Reactivos</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'dispositivos-medicos-vitales-no-disponibles' else '' }}" href="/productos-vigilados/dispositivos-medicos/dispositivos-medicos-vitales-no-disponibles">Dispositivos Médicos Vitales No Disponibles</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'base-datos-ddmyot' else '' }}" href="/productos-vigilados/dispositivos-medicos/base-datos-ddmyot">Base de Datos DDMYOT</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'estandar-semantico-codificacion-dispositivos' else '' }}" href="/productos-vigilados/dispositivos-medicos/estandar-semantico-codificacion-dispositivos">Estándar Semántico y Codificación de Dispositivos</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'investigacion-clinica' else '' }}" href="/productos-vigilados/dispositivos-medicos/investigacion-clinica">Investigación Clínica en Dispositivos Médicos</a></li>
+                <li><a t-attf-class="{{ 'active' if subpage == 'preguntas-frecuentes-dispositivos' else '' }}" href="/productos-vigilados/dispositivos-medicos/preguntas-frecuentes-dispositivos">Preguntas Frecuentes sobre Dispositivos Médicos</a></li>
+            </ul>
+        </div>
+    </template>
+
+    <!-- Complete Sidebar Component -->
+    <template id="invima_sidebar">
+        <div class="invima-sidebar">
+            <!-- Main Categories -->
+            <t t-call="invima_website.invima_sidebar_main_categories"/>
+
+            <!-- Contextual Submenu -->
+            <t t-if="category == 'alimentos'">
+                <t t-call="invima_website.invima_sidebar_alimentos_submenu"/>
+            </t>
+            <t t-elif="category == 'medicamentos'">
+                <t t-call="invima_website.invima_sidebar_medicamentos_submenu"/>
+            </t>
+            <t t-elif="category == 'cosmeticos'">
+                <t t-call="invima_website.invima_sidebar_cosmeticos_submenu"/>
+            </t>
+            <t t-elif="category == 'dispositivos'">
+                <t t-call="invima_website.invima_sidebar_dispositivos_submenu"/>
+            </t>
+        </div>
+    </template>
+</odoo>

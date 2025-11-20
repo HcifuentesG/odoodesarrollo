@@ -1,0 +1,186 @@
+<odoo>
+
+    <!-- Main Pages -->
+    <template id="alimentos_y_bebidas">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <!-- SIDEBAR -->
+                <t t-set="category" t-value="'alimentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <!-- MAIN CONTENT -->
+                <div class="main-content">
+                    <!-- Hero Section -->
+                    <div class="content-card hero-card hero-alimentos">
+                        <div class="text-center">
+                            <img src="/invima_website/static/src/img/icons/alimentos_color.png" alt="Alimentos" class="hero-icon" style="background: rgba(255,255,255,0.9); border-radius: 12px; padding: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.3);"/>
+                            <h1 style="color: white; margin-bottom: 1rem;">Alimentos y Bebidas</h1>
+                            <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem; max-width: 600px; margin: 0 auto;">
+                                Vigilancia sanitaria integral para garantizar la inocuidad y calidad de los alimentos y bebidas en Colombia
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Overview Section -->
+                    <div class="content-card fade-in-up">
+                        <div class="content-card-header">
+                            <h2 class="content-card-title">
+                                <img src="/invima_website/static/src/bootstrap-icons/info-circle.svg" alt="Info" class="content-icon"/>
+                                Información General
+                            </h2>
+                        </div>
+                        <div class="content-card-description">
+                            <p>La información está organizada según las etapas del ciclo de vida de los productos, desde autorización para comercialización, vigilancia poscomercialización, hasta sanción por incumplimiento normativo.</p>
+
+                            <div class="info-box">
+                                <img src="/invima_website/static/src/bootstrap-icons/shield-check.svg" alt="Protección" class="info-box-icon"/>
+                                <div class="info-box-content">
+                                    <div class="info-box-title">Protección al Consumidor</div>
+                                    <div class="info-box-text">INVIMA garantiza que todos los alimentos y bebidas comercializados cumplan con los estándares sanitarios más exigentes.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Process Steps -->
+                    <div class="content-card fade-in-up process-horizontal">
+                        <div class="content-card-header">
+                            <h2 class="content-card-title">
+                                <img src="/invima_website/static/src/bootstrap-icons/arrow-right.svg" alt="Proceso" class="content-icon"/>
+                                Proceso de Vigilancia Sanitaria
+                            </h2>
+                        </div>
+
+                        <div class="process-step">
+                            <div class="process-step-number">1</div>
+                            <div class="process-step-content">
+                                <div class="process-step-title">Registro y Autorización</div>
+                                <div class="process-step-description">Evaluación técnica y sanitaria de productos antes de su comercialización.</div>
+                            </div>
+                        </div>
+
+                        <div class="process-step">
+                            <div class="process-step-number">2</div>
+                            <div class="process-step-content">
+                                <div class="process-step-title">Vigilancia en Mercado</div>
+                                <div class="process-step-description">Monitoreo continuo de productos comercializados y toma de muestras.</div>
+                            </div>
+                        </div>
+
+                        <div class="process-step">
+                            <div class="process-step-number">3</div>
+                            <div class="process-step-content">
+                                <div class="process-step-title">Control de Calidad</div>
+                                <div class="process-step-description">Análisis de laboratorio y verificación del cumplimiento normativo.</div>
+                            </div>
+                        </div>
+
+                        <div class="process-step">
+                            <div class="process-step-number">4</div>
+                            <div class="process-step-content">
+                                <div class="process-step-title">Acciones Correctivas</div>
+                                <div class="process-step-description">Medidas preventivas y correctivas ante incumplimientos detectados.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Categories Grid -->
+                    <div class="content-card fade-in-up">
+                        <div class="content-card-header">
+                            <h2 class="content-card-title">
+                                <img src="/invima_website/static/src/bootstrap-icons/grid-3x3-gap.svg" alt="Categorías" class="content-icon"/>
+                                Categorías de Productos
+                            </h2>
+                        </div>
+
+                        <div class="feature-grid">
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/file-earmark-medical.svg" alt="General" class="feature-icon icon-alimentos"/>
+                                <div class="feature-title">Información General</div>
+                                <div class="feature-description">Marco normativo y procedimientos generales aplicables a todos los alimentos y bebidas.</div>
+                                <a href="/productos-vigilados/alimentos" class="btn btn-outline-success btn-sm mt-3">
+                                    <img src="/invima_website/static/src/bootstrap-icons/arrow-right.svg" alt="Ver más" class="content-icon" style="margin-right: 4px;"/>
+                                    Explorar
+                                </a>
+                            </div>
+
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/egg-fried.svg" alt="Carne" class="feature-icon icon-alimentos"/>
+                                <div class="feature-title">Productos Cárnicos</div>
+                                <div class="feature-description">Regulación sanitaria específica para carne, embutidos y productos derivados.</div>
+                                <a href="/productos-vigilados/alimentos/carne" class="btn btn-outline-success btn-sm mt-3">
+                                    <img src="/invima_website/static/src/bootstrap-icons/arrow-right.svg" alt="Ver más" class="content-icon" style="margin-right: 4px;"/>
+                                    Explorar
+                                </a>
+                            </div>
+
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/cup-straw.svg" alt="Bebidas" class="feature-icon icon-alimentos"/>
+                                <div class="feature-title">Bebidas Alcohólicas</div>
+                                <div class="feature-description">Control y regulación de bebidas fermentadas, destiladas y compuestas.</div>
+                                <a href="/productos-vigilados/alimentos/bebidas-alcoholicas" class="btn btn-outline-success btn-sm mt-3">
+                                    <img src="/invima_website/static/src/bootstrap-icons/arrow-right.svg" alt="Ver más" class="content-icon" style="margin-right: 4px;"/>
+                                    Explorar
+                                </a>
+                            </div>
+
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/droplet.svg" alt="Pesca" class="feature-icon icon-alimentos"/>
+                                <div class="feature-title">Pesca y Acuicultura</div>
+                                <div class="feature-description">Productos pesqueros frescos, congelados y procesados de origen marino y continental.</div>
+                                <a href="/productos-vigilados/alimentos/pesca-y-acuicultura" class="btn btn-outline-success btn-sm mt-3">
+                                    <img src="/invima_website/static/src/bootstrap-icons/arrow-right.svg" alt="Ver más" class="content-icon" style="margin-right: 4px;"/>
+                                    Explorar
+                                </a>
+                            </div>
+
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/basket.svg" alt="Otros" class="feature-icon icon-alimentos"/>
+                                <div class="feature-title">Otros Alimentos</div>
+                                <div class="feature-description">Lácteos, cereales, frutas, verduras, productos procesados y preparados.</div>
+                                <a href="/productos-vigilados/alimentos/otros-alimentos-y-bebidas" class="btn btn-outline-success btn-sm mt-3">
+                                    <img src="/invima_website/static/src/bootstrap-icons/arrow-right.svg" alt="Ver más" class="content-icon" style="margin-right: 4px;"/>
+                                    Explorar
+                                </a>
+                            </div>
+
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/clipboard-check.svg" alt="Sala" class="feature-icon icon-alimentos"/>
+                                <div class="feature-title">Sala Especializada</div>
+                                <div class="feature-description">Procesos administrativos especializados para casos complejos y sanciones.</div>
+                                <a href="/productos-vigilados/alimentos/sala-especializada" class="btn btn-outline-success btn-sm mt-3">
+                                    <img src="/invima_website/static/src/bootstrap-icons/arrow-right.svg" alt="Ver más" class="content-icon" style="margin-right: 4px;"/>
+                                    Explorar
+                                </a>
+                            </div>
+
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/clipboard-check.svg" alt="Plan" class="feature-icon icon-alimentos"/>
+                                <div class="feature-title">Plan Nacional IVC</div>
+                                <div class="feature-description">Estrategia nacional para la inocuidad y calidad de alimentos y bebidas.</div>
+                                <a href="/productos-vigilados/alimentos/plan-nacional-de-ivc" class="btn btn-outline-success btn-sm mt-3">
+                                    <img src="/invima_website/static/src/bootstrap-icons/arrow-right.svg" alt="Ver más" class="content-icon" style="margin-right: 4px;"/>
+                                    Explorar
+                                </a>
+                            </div>
+
+                            <div class="feature-item">
+                                <img src="/invima_website/static/src/bootstrap-icons/geo-alt.svg" alt="Entidades" class="feature-icon icon-alimentos"/>
+                                <div class="feature-title">Entidades Territoriales</div>
+                                <div class="feature-description">Coordinación con autoridades locales y regionales en vigilancia sanitaria.</div>
+                                <a href="/productos-vigilados/alimentos/entidades-territoriales" class="btn btn-outline-success btn-sm mt-3">
+                                    <img src="/invima_website/static/src/bootstrap-icons/arrow-right.svg" alt="Ver más" class="content-icon" style="margin-right: 4px;"/>
+                                    Explorar
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                </div>
+            </div>
+        </t>
+    </template>
+
+</odoo>

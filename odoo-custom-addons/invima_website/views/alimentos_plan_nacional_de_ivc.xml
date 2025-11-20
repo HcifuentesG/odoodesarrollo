@@ -1,0 +1,128 @@
+<odoo>
+
+    <template id="alimentos_plan_nacional_de_ivc">
+        <t t-call="website.layout">
+            <t t-set="head">
+                <script type="text/javascript" src="/invima_website/static/src/js/tabs_accordion.js"/>
+                <link rel="stylesheet" href="/invima_website/static/src/bootstrap-icons/bootstrap-icons.css"/>
+            </t>
+            <div class="invima-website">
+                <!-- SIDEBAR -->
+                <t t-set="category" t-value="'alimentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <!-- Main Content -->
+                <main class="main-content">
+                    <div class="content-wrapper">
+                        <!-- HERO SECTION - EDITABLE -->
+                        <section class="s_cover bg-dark pt96 pb96 s_parallax_is_fixed" data-snippet="s_cover" data-name="Cover">
+                            <span class="s_parallax_bg fit bg-dark" style="background-image: linear-gradient(135deg, var(--color-alimentos) 0%, #007a46 100%);"/>
+                            <div class="container">
+                                <div class="row align-items-center">
+                                    <div class="col-lg-6 offset-lg-3 text-center text-white">
+                                        <div class="hero-icon mb-4">
+                                            <i class="bi bi-clipboard-check hero-bootstrap-icon" style="font-size: 4rem; opacity: 0.9;"/>
+                                        </div>
+                                        <h1 class="display-4 fw-bold mb-4">Plan Nacional de Inspección, Vigilancia y Control</h1>
+                                        <p class="lead mb-0">Plan Nacional de Inspección, Vigilancia y Control de Alimentos y Bebidas (PNIVC) 2021-2026</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <div class="page-content">
+                            <!-- DESCRIPCIÓN INTRODUCTORIA - EDITABLE -->
+                            <section class="s_text_block pt32 pb32" data-snippet="s_text_block" data-name="Text">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-lg-10 offset-lg-1">
+                                            <div class="s_text_block_content">
+                                                <div class="content-card">
+                                                    <div class="content-card-header">
+                                                        <i class="bi bi-info-circle content-icon"/>
+                                                        <h2 class="content-card-title">Acerca del PNIVC</h2>
+                                                    </div>
+                                                    <div class="content-card-description">
+                                                        <div class="oe_structure">
+                                                            <p>Mediante la Circular 046 de 2016 el Ministerio de Salud y Protección Social asignó al Invima la responsabilidad de construir el Plan Nacional de Inspección, Vigilancia y Control - PNIVC de Alimentos y Bebidas.</p>
+                                                            <p>En atención a dicha responsabilidad, la Dirección de Alimentos y Bebidas lideró la elaboración y presentación al Ministerio de Salud y Protección Social del PNIVC de Alimentos y Bebidas 2021-2026.</p>
+                                                            <p>El PNIVC concreta los procesos de inspección, vigilancia y control en un conjunto de acciones a ser ejecutadas por las autoridades sanitarias (Invima - Entidades Territoriales de Salud) en cumplimiento de sus competencias y responsabilidades.</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+
+                            <!-- SECCIONES DEL PLAN - EDITABLE -->
+                            <section class="s_text_block pt32 pb32" data-snippet="s_text_block" data-name="Text">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-lg-10 offset-lg-1">
+                                            <div class="s_text_block_content">
+                                                <div class="oe_structure">
+                                                    <div class="content-card">
+                                                        <div class="content-card-header">
+                                                            <i class="bi bi-file-text content-icon"/>
+                                                            <h2 class="content-card-title">Plan Nacional de Inspección, Vigilancia y Control de Alimentos y Bebidas (PNIVC)</h2>
+                                                        </div>
+                                                        <div class="content-card-description">
+                                                            <div class="plan-sections">
+                                                                <div class="plan-section">
+                                                                    <h4><i class="bi bi-1-circle section-icon"/> Sección I</h4>
+                                                                    <p>Fiscalización sanitaria en las etapas de fabricación, procesamiento, preparación, envase, almacenamiento, ensamble, transporte, distribución y comercialización de Alimentos y Bebidas en el territorio nacional.</p>
+                                                                </div>
+
+                                                                <div class="plan-section">
+                                                                    <h4><i class="bi bi-2-circle section-icon"/> Sección II</h4>
+                                                                    <p>Fiscalización sanitaria de la importación de alimentos, materias primas para uso en el procesamiento de Alimentos y Bebidas Alcohólicas.</p>
+                                                                </div>
+
+                                                                <div class="plan-section">
+                                                                    <h4><i class="bi bi-3-circle section-icon"/> Sección III</h4>
+                                                                    <p>Aseguramiento sanitario de la cadena productiva de Alimentos y Bebidas.</p>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="content-card">
+                                                        <div class="content-card-header">
+                                                            <i class="bi bi-bar-chart content-icon"/>
+                                                            <h2 class="content-card-title">Componentes Adicionales</h2>
+                                                        </div>
+                                                        <div class="content-card-description">
+                                                            <div class="additional-components">
+                                                                <div class="component-item">
+                                                                    <i class="bi bi-search component-icon"/>
+                                                                    <div class="component-content">
+                                                                        <h5>Diagnóstico de la Problemática Sanitaria Nacional</h5>
+                                                                        <p>Análisis detallado de la situación sanitaria actual de alimentos y bebidas en Colombia.</p>
+                                                                    </div>
+                                                                </div>
+
+                                                                <div class="component-item">
+                                                                    <i class="bi bi-building component-icon"/>
+                                                                    <div class="component-content">
+                                                                        <h5>Pilares del Plan Nacional de Desarrollo (2018-2022)</h5>
+                                                                        <p>Relación con la inocuidad y calidad de alimentos y bebidas en el marco del PND.</p>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </t>
+    </template>
+</odoo>

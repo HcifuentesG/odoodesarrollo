@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="medicamentos_normatividad_medicamentos">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'medicamentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="content-card hero-card hero-medicamentos">
+                        <div class="text-center">
+                            <img src="/invima_website/static/src/img/icons/medicamentos_azul_grande.png" alt="Medicamentos" class="hero-icon" style="background: rgba(255,255,255,0.9); border-radius: 12px; padding: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.3);"/>
+                            <h1 style="color: white; margin-bottom: 1rem;">Normatividad aplicable a Medicamentos y Productos Biológicos</h1>
+                        </div>
+                    </div>
+                    <div class="page-content">
+                        <div class="oe_structure">
+
+                        
+
+                                            <!-- Accordions Section -->
+                                            <section class="s_faq_collapse pt32 pb32" data-snippet="s_faq_collapse">
+                                                <div class="container">
+                                                    <div id="accordion-global" class="accordion" role="tablist">
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-1" role="tab" aria-controls="accordion-global-item-1" data-bs-toggle="collapse" aria-expanded="true" class="card-header o_default_snippet_text">Resoluciones</a>
+                                                            <div id="accordion-global-item-1" class="collapse show" data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><ul><li><a href="https://normograma.invima.gov.co/compilacion/docs/resolucion_minsaludps_2950_2019.htm">Resolución 2950 de 2019</a> - Por la cual se expide la Guía para la Evaluación de Comparabilidad de Medicamentos Biológicos y se dictan otras disposiciones.  </li><li><a href="https://normograma.invima.gov.co/compilacion/docs/resolucion_minsaludps_3157_2018.htm">Resolución No. 3157 de 2018</a></li><li><a href="https://normograma.invima.gov.co/compilacion/docs/resolucion_minsaludps_1606_2014.htm">Resolución 1606 de 2014</a> - Por la cual se establece lineamientos técnicos para la presentación de información en el control de vacunas. </li><li><a href="https://normograma.invima.gov.co/compilacion/docs/resolucion_minsaludps_5402_2015.htm">Resolución 5402 de 2015</a> - Por la cual se expide el manual y el instrumento de verificación de las Buenas Prácticas de Manufactura de Medicamentos Biológicos. </li><li><a href="https://normograma.invima.gov.co/compilacion/docs/resolucion_minsaludps_3690_2016.htm#5">Resolución 3690 de 2016 Medicamentos Biológicos</a> - Por la cual se expide la Guía de Estabilidad de Medicamentos Biológicos.</li><li><a href="https://normograma.invima.gov.co/compilacion/docs/resolucion_minsalud_0620_2002.htm">Resolución 620 de 23 de Mayo 2002</a> - "Por la cual se adopta el manual de normas farmacológicas". </li></ul></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-2" role="tab" aria-controls="accordion-global-item-2" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">Circulares</a>
+                                                            <div id="accordion-global-item-2" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><ul><li><a href="/sites/default/files/medicamentos-productos-biologicos/circular_externa_dg-1000-016-2025.pdf">Circular DG-1000-016-2025</a></li><li><a href="/sites/default/files/medicamentos-productos-biologicos/Circulares/2025/circular_de_renovaciones.pdf">Circular Externa 3000-0088-2025</a> - Circular tratamiento renovaciones<br/><a href="/sites/default/files/medicamentos-productos-biologicos/Circulares/2024/Circular%20003-2024%20Registro%20sanitario%20con%20visita.pdf">Circular DG 003-2024</a> Registro sanitario con visita</li><li><a href="https://normograma.invima.gov.co/compilacion/docs/circular_invima_0019_2023.htm">Circular DG 1000-0019-2023</a> Cumplimiento de las disposiciones establecidas en el Decreto 1782 del 2014 en aplicación de los lineamientos fijados en el decreto 1474 del 2023. </li><li><a href="https://normograma.invima.gov.co/compilacion/docs/circular_invima_0058_2018.htm?resaltar=Circular+58">Circular DG 100-058-18</a> Lineamientos de presentación y evaluación de modificaciones de información farmacológica relacionadas con aspectos de seguridad, insertos, información para prescribir y documentos relacionados. </li><li><a href="https://normograma.invima.gov.co/compilacion/docs/circular_invima_0175_2017.htm">Circular DG 100-0175-17</a> Implementación resolución 1124 de 2016 </li><li><a href="https://normograma.invima.gov.co/compilacion/docs/circular_invima_7468_2016.htm">Circular 600-7468-2016</a> sobre la exigencia de PGR en Evaluación farmacológica </li></ul></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-3" role="tab" aria-controls="accordion-global-item-3" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">Decretos</a>
+                                                            <div id="accordion-global-item-3" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><ul><li><a href="https://normograma.invima.gov.co/compilacion/docs/decreto_1474_2023.htm">Decreto 1474 de 2023</a> - Por el cual se modifican los artículos 5° del Decreto número 2086 de 2010, numerales 8.1, 8.2.2, del artículo 8° y el artículo 18 del Decreto número 334 de 2022.</li><li><a href="https://normograma.invima.gov.co/compilacion/docs/decreto_0334_2022.htm">Decreto 334 de 2022</a>- Por el cual se establecen disposiciones para la renovación, modificación y suspensión de registros sanitarios de medicamentos de síntesis química, gases medicinales, biológicos y homeopáticos. </li><li><a href="https://normograma.invima.gov.co/compilacion/docs/decreto_0322_2023.htm  ">Decreto 322 de 2023 </a>- Por el cual se modifican los artículos 6°, 19, 23, 28 y 29 del Decreto número 334 de 2022.  </li><li><a href="https://normograma.invima.gov.co/compilacion/docs/decreto_1782_2014.htm">Decreto 1782 de 2014</a> - Por el cual se establecen los requisitos y el procedimiento para las Evaluaciones Farmacológica y Farmacéutica de los medicamentos biológicos en el trámite del registro sanitario. </li><li><a href="https://normograma.invima.gov.co/compilacion/docs/decreto_1505_2014.htm">Decreto 1505 de 2014</a> - Por el cual se modifica el literal "ñ" del artículo 22 del Decreto 677 de 1995. </li><li><a href="https://normograma.invima.gov.co/compilacion/docs/decreto_0426_2009.htm">Decreto 426 de 2009</a> - Modifica el literal a del artículo 31 del Decreto 677 de 1995. </li><li><a href="https://normograma.invima.gov.co/compilacion/docs/decreto_0677_1995.htm">Decreto 677 de 1995</a> - Por el cual se reglamenta parcialmente el Régimen de Registros y Licencias, el Control de Calidad, así como el Régimen de Vigilancia Sanitaria de Medicamentos, Cosméticos, Preparaciones Farmacéuticas a base de Recursos Naturales, Productos de Aseo, Higiene y Limpieza y otros productos de uso doméstico y se dictan otras disposiciones sobre la materia. </li></ul></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-4" role="tab" aria-controls="accordion-global-item-4" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">Leyes</a>
+                                                            <div id="accordion-global-item-4" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><ul><li><a href="https://normograma.invima.gov.co/compilacion/docs/ley_1751_2015.htm">Ley 1751 de 2015</a> - Por medio de la cual se regula el derecho fundamental a la salud y se dictan otras disposiciones. </li><li><a href="https://normograma.invima.gov.co/compilacion/docs/ley_1753_2015.htm">Ley 1753 de 2015</a> - Por la cual se expide el Plan Nacional de Desarrollo 2014-2018 “Todos por un nuevo país”. </li><li><a href="https://normograma.invima.gov.co/compilacion/docs/ley_1438_2011.htm">Ley 1438 de 2011</a> - Por medio de la cual se reforma el Sistema General de Seguridad Social en Salud y se dictan otras disposiciones; Art. 50 </li><li><a href="https://normograma.invima.gov.co/compilacion/docs/ley_0009_1979.htm">Ley 9 de 1979</a> - Por la cual se dictan Medidas Sanitarias, denominada Código Sanitario, establece en su artículo 457 que todos los medicamentos y/o productos farmacéuticos que incidan en la salud individual o colectiva necesitan registro sanitario para su importación, exportación, fabricación y venta. </li></ul></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </section>
+
+                                            <section class="s_text_image pt32 pb32" data-snippet="s_text_image">
+                                                <div class="container">
+                                                    <div class="row align-items-center">
+                                                        <div class="col-lg-6 pt16 pb16">
+                                                            <img src="https://www.invima.gov.co/sites/default/files/2024-08/alimentos_color.png" class="img img-fluid mx-auto" alt="Alimentos y bebidas"/>
+                                                        </div>
+                                                        <div class="col-lg-6 pt16 pb16">
+                                                            <h2>Contenido relacionado</h2>
+                                                            <p>Edite este texto para contextualizar la imagen o agregar detalles relevantes.</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </section>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+</odoo>

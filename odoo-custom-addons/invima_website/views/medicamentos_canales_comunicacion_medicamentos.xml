@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="medicamentos_canales_comunicacion_medicamentos">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'medicamentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="content-card hero-card hero-medicamentos">
+                        <div class="text-center">
+                            <img src="/invima_website/static/src/img/icons/medicamentos_azul_grande.png" alt="Medicamentos" class="hero-icon" style="background: rgba(255,255,255,0.9); border-radius: 12px; padding: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.3);"/>
+                            <h1 style="color: white; margin-bottom: 1rem;">Canales de comunicación de la dirección de Medicamentos y Productos Biológicos</h1>
+                        </div>
+                    </div>
+                    <div class="page-content">
+                        <div class="oe_structure">
+
+                        
+
+                        <section class="s_text_block pt40 pb40" data-snippet="s_text_block">
+                            <div class="container s_allow_columns">
+                                <p>Call center: (601) 7422121 Extensión 3601</p>
+                            </div>
+                        </section>
+
+                                            <!-- Accordions Section -->
+                                            <section class="s_faq_collapse pt32 pb32" data-snippet="s_faq_collapse">
+                                                <div class="container">
+                                                    <div id="accordion-global" class="accordion" role="tablist">
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-1" role="tab" aria-controls="accordion-global-item-1" data-bs-toggle="collapse" aria-expanded="true" class="card-header o_default_snippet_text">PARA MEDICAMENTOS DE SINTESIS QUÍMICA NACIONAL</a>
+                                                            <div id="accordion-global-item-1" class="collapse show" data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><p>Call center: (601) 7422121 Extensión 3601</p><p>Consultas sobre la resolución 3157 de 2018 y su anexo técnico es el correo electrónico: <a href="mailto:estabilidadSQ@invima.gov.co">estabilidadSQ@invima.gov.co</a></p><p>Consultas complejas sobre  <a href="mailto:consultasmedicamento@invima.gov.co">consultasmedicamento@invima.gov.co</a></p><p>Únicamente se maneja cuando se requiere información de los estados de solicitudes de IUM y demás información relacionada <a href="mailto:ium@invima.gov.co">ium@invima.gov.co</a></p><p>Para reportes de no comercialización escriba al correo <a href="mailto:nocomercializacion@invima.gov.co">nocomercializacion@invima.gov.co</a></p></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-2" role="tab" aria-controls="accordion-global-item-2" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">PARA MEDICAMENTOS DE SINTESIS QUÍMICA IMPORTADOS</a>
+                                                            <div id="accordion-global-item-2" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><p>Call center: (601) 7422121 Extensión 3601</p><p>Consultas sobre la Resolución 3157 de 2018 y su anexo técnico al correo electrónico: <a href="mailto:estabilidadSQ@invima.gov.co">estabilidadSQ@invima.gov.co</a></p><p>Consultas complejas envíe su solicitud al correo electrónico contactenos@invima.gov.co adjuntando para el efecto el <a href="https://www.invima.gov.co/sites/default/files/atencion-al-ciudadno/formato%C3%BAnicodepqrdaicpqrfm006.xls">Formato Único de PQRD - AIC-PQR-FM006</a>  o el formato para <a href="https://www.invima.gov.co/sites/default/files/atencion-al-ciudadno/sugerencias.xls">Sugerencias</a>. </p><p>Información de los estados de solicitudes de IUM y demás información relacionada al correo electrónico: <a href="mailto:ium@invima.gov.co">ium@invima.gov.co</a></p><p>Para reportes de no comercialización escriba al correo electrónico: <a href="mailto:nocomercializacion@invima.gov.co">nocomercializacion@invima.gov.co</a></p><p>Estado de Trámites, corrección de base de datos y consultas sencillas al correo electrónico: <a href="mailto:regconriesgo@invima.gov.co.">regconriesgo@invima.gov.co.</a></p><p>Citas de consulta tecnica virtual: Dia martes de 8am a 12m enviando su solicitud a <a href="https://app.invima.gov.co/citas/index.php?a=add&amp;amp;catid=1">https://app.invima.gov.co/citas/index.php?a=add&amp;catid=1</a></p><p> </p></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-3" role="tab" aria-controls="accordion-global-item-3" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">PARA MEDICAMENTOS BIOLÓGICOS</a>
+                                                            <div id="accordion-global-item-3" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><p><a href="mailto:registrosbiologicos@invima.gov.co">registrosbiologicos@invima.gov.co</a></p></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-4" role="tab" aria-controls="accordion-global-item-4" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">GRUPO DE REGISTROS SANITARIOS DE PRODUCTOS FITOTERAPÉUTICOS, MEDICAMENTOS, HOMEOPÁTICOS Y SUPLEMENTOS DIETARIOS Y CONSULTAS CANNABIS</a>
+                                                            <div id="accordion-global-item-4" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><p>Consultas técnicas relacionadas con registro sanitario de productos fitoterapéuticos, medicamentos homeopáticos y suplementos dietarios: <a href="mailto:consultasfitohomosd@invima.gov.co">consultasfitohomosd@invima.gov.co</a></p><p>Call center: (601) 7422121 Extensión 3250</p><p>Para consultas en específico de cannabis:                                                 <a href="mailto:consultascannabismedicamentos@invima.gov.co">consultascannabismedicamentos@invima.gov.co</a></p></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-5" role="tab" aria-controls="accordion-global-item-5" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">GRUPO FARMACOVIGILANCIA</a>
+                                                            <div id="accordion-global-item-5" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><p>Consultas sobre el reporte de eventos adversos, plan de gestión de riesgos e</p><p>informes periódicos de seguridad.</p><p><a href="mailto:Invimafv@invima.gov.co">Invimafv@invima.gov.co</a>, <a href="mailto:reportefv@invima.gov.co">reportefv@invima.gov.co</a></p><p>Call center: (601) 7422121 Extensión 3401 </p></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-6" role="tab" aria-controls="accordion-global-item-6" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">GRUPO DE APOYO A SALAS</a>
+                                                            <div id="accordion-global-item-6" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><p>Consultas del grupo técnicas, estados de trámite, consultas relacionadas con el grupo <a href="mailto:grupoapoyocomisionrevisora@invima.gov.co">grupoapoyocomisionrevisora@invima.gov.co</a></p><p>Consultas puntuales de  Medicamentos Vitales no disponibles: <a href="mailto:vitalesnodisponibles@invima.gov.co">vitalesnodisponibles@invima.gov.co</a></p><p>Consultas puntuales de Desabastecimiento <a href="mailto:desabastecimientomedicamentos@invima.gov.co">desabastecimientomedicamentos@invima.gov.co</a></p></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-7" role="tab" aria-controls="accordion-global-item-7" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">GRUPO TÉCNICO</a>
+                                                            <div id="accordion-global-item-7" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><p>Visitas a plantas para certificar BPM (Buenas Prácticas de Manufactura) BPL (Buenas Prácticas de Laboratorio) BPE (Buenas Prácticas de Elaboración), Temas de gas medicinal cuando mencione áreas</p><p>consultasauditoriasbpx@invima.gov.co</p><p>Call center: (601) 7422121 Extensión 3350 y 3351 </p></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-8" role="tab" aria-controls="accordion-global-item-8" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">GRUPO DE INVESTIGACIÓN CLINICA</a>
+                                                            <div id="accordion-global-item-8" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><p>Call center: (601) 7422121 Extensión 3101</p><p>Estados de trámite, consultas relacionadas visitas de BPC, sometimiento de protocolos de investigación y otros asociados</p><p>invimabpc@invima.gov.co</p></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-9" role="tab" aria-controls="accordion-global-item-9" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">GRUPO DE ARTICULACION</a>
+                                                            <div id="accordion-global-item-9" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><p>Consultas relacionadas con el grupo, únicamente temas como: denuncias, quejas o reclamos, acerca de productos fraudulentos o alterados, que sean competencia de la Dirección de Medicamentos (Medicamentos, suplementos dietarios, homeopáticos y fitoterapéuticos)</p><p>Articulacionessecretarias@invima.gov.co</p><p>Call center: (601) 7422121 Extensión 3150 </p></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-10" role="tab" aria-controls="accordion-global-item-10" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">GRUPO DE PUBLICIDAD</a>
+                                                            <div id="accordion-global-item-10" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><p>Estados de trámite, consultas relacionadas con el grupo como autorizaciones previas de publicidad de suplementos dietarios y reporte en el Aplicativo de Plubimed de publicidad, promoción e información no publicitaria de medicamentos, biológicos, fitoterapéuticos y homeopáticos para control posterior conforme a la Resolución 1896 de 2023.</p><p>publimed@invima.gov.co</p><p>Micrositio en el Portal Web, Preguntas frecuentes:</p><p>https://www.invima.gov.co/productos-vigilados/medicamentos-y-productos-biologicos/control-de-publicidad</p><p>(601) 7422121 Extensión 3200</p></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-11" role="tab" aria-controls="accordion-global-item-11" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">SOLICITUD DE CITAS</a>
+                                                            <div id="accordion-global-item-11" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><p>SOLICITE SU CITA<br/><a href="https://outlook.office365.com/owa/calendar/CitasVirtualesMedicamentosINVIMA@invima.gov.co/bookings/">Cita técnica para Medicamentos y Productos Biológicos </a></p></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-12" role="tab" aria-controls="accordion-global-item-12" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">CUANDO SE TIENE PROBLEMAS DE NOTIFICACION DE ALGUN ACTO ADMINISTRATIVO</a>
+                                                            <div id="accordion-global-item-12" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><p> Escribir al correo dirmedicamentos@invima.gov.co</p></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="card bg-white" data-name="Item" role="presentation">
+                                                            <a href="#" data-bs-target="#accordion-global-item-13" role="tab" aria-controls="accordion-global-item-13" data-bs-toggle="collapse" aria-expanded="false" class="collapsed card-header o_default_snippet_text">PUBLICACIÓN DE LOS TIEMPOS DE LOS TRÁMITES DE LA DMPB</a>
+                                                            <div id="accordion-global-item-13" class="collapse " data-bs-parent="#accordion-global" role="tabpanel">
+                                                                <div class="card-body">
+                                                                    <section class="s_text_block pt16 pb16" data-snippet="s_text_block">
+                                                                        <div class="container s_allow_columns">
+                                                                            <dd><p>Se encuentra en la página web www.invima.gov.co/medicamentos y productos biológicos/tiempo en los tramites de registros sanitarios y trámites asociados DMPB</p></dd>
+                                                                        </div>
+                                                                    </section>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </section>
+
+                                            <section class="s_text_image pt32 pb32" data-snippet="s_text_image">
+                                                <div class="container">
+                                                    <div class="row align-items-center">
+                                                        <div class="col-lg-6 pt16 pb16">
+                                                            <img src="https://www.invima.gov.co/sites/default/files/2024-08/alimentos_color.png" class="img img-fluid mx-auto" alt="Alimentos y bebidas"/>
+                                                        </div>
+                                                        <div class="col-lg-6 pt16 pb16">
+                                                            <h2>Contenido relacionado</h2>
+                                                            <p>Edite este texto para contextualizar la imagen o agregar detalles relevantes.</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </section>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+</odoo>

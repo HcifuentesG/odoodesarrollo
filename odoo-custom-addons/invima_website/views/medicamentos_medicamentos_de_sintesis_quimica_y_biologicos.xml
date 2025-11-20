@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="medicamentos_medicamentos_de_sintesis_quimica_y_biologicos">
+        <t t-call="website.layout">
+            <div class="invima-website">
+                <t t-set="category" t-value="'medicamentos'"/>
+                <t t-call="invima_website.invima_sidebar"/>
+
+                <div class="main-content">
+                    <div class="content-card hero-card hero-medicamentos">
+                        <div class="text-center">
+                            <img src="/invima_website/static/src/img/icons/medicamentos_azul_grande.png" alt="Medicamentos" class="hero-icon" style="background: rgba(255,255,255,0.9); border-radius: 12px; padding: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border: 1px solid rgba(255,255,255,0.3);"/>
+                            <h1 style="color: white; margin-bottom: 1rem;">Medicamentos de síntesis química y biológica</h1>
+                        </div>
+                    </div>
+                    <div class="page-content">
+                        <div class="oe_structure">
+
+                        
+
+                        <section class="s_text_block pt40 pb40" data-snippet="s_text_block">
+                            <div class="container s_allow_columns">
+                                <p>De acuerdo con las funciones reguladoras establecidas por la Organización Mundial de Salud (OMS) para las agencias regulatorias de productos médicos, las cuales contemplan todo el sistema regulatorio y las diferentes actividades internas y externas relacionadas con el ciclo de vida y toda la cadena del producto, en esta sección se encuentra la información de las siguientes funciones reguladoras:</p>
+                            </div>
+                        </section>
+
+                                            <section class="s_text_image pt32 pb32" data-snippet="s_text_image">
+                                                <div class="container">
+                                                    <div class="row align-items-center">
+                                                        <div class="col-lg-6 pt16 pb16">
+                                                            <img src="https://www.invima.gov.co/sites/default/files/2024-08/alimentos_color.png" class="img img-fluid mx-auto" alt="Alimentos y bebidas"/>
+                                                        </div>
+                                                        <div class="col-lg-6 pt16 pb16">
+                                                            <h2>Contenido relacionado</h2>
+                                                            <p>Edite este texto para contextualizar la imagen o agregar detalles relevantes.</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </section>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+</odoo>
