@@ -57,6 +57,7 @@
     'assets': {
         'web.assets_frontend': [
             'invima_website/static/src/css/style.css',
+            'invima_website/static/src/js/attachments.js',
         ]
     },
     'license': 'LGPL-3',

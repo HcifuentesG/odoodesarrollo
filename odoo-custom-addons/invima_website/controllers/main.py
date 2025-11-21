@@ -291,6 +291,7 @@ class InvimaWebsiteController(http.Controller):
             data = f.read()
         headers = [
             ('Content-Type', content_type),
-            ('Content-Disposition', f'inline; filename="{safe_name}"')
+            ('Content-Disposition', f'inline; filename="{safe_name}"'),
+            ('Accept-Ranges', 'bytes')
         ]
         return request.make_response(data, headers=headers)
